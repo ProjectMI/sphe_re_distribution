@@ -1,0 +1,1223 @@
+section	id	text
+missing	0	// noname\r\nFULL
+male	0	//
+male	1	Коридон
+male	2	Абрахам
+male	3	Акиллиз
+male	4	Адельберт
+male	5	Бальтазар
+male	6	Колман
+male	7	Эймон
+male	8	Алан
+male	9	Аларик
+male	10	Олбан
+male	11	Альбин
+male	12	Олден
+male	13	Олдис
+male	14	Олдрич
+male	15	Элфи
+male	16	Альфред
+male	17	Алгер
+male	18	Аллан
+male	19	Алистер
+male	20	Алмерик
+male	21	Алмон
+male	22	Альвар
+male	23	Элвин
+male	24	Ангус
+male	25	Ансель
+male	26	Энтони
+male	27	Арчибальд
+male	28	Армин
+male	29	Артур
+male	30	Эшли
+male	31	Этвуд
+male	32	Август
+male	33	Остин
+male	34	Аксель
+male	35	Эймер
+male	36	Банкрофт
+male	37	Бернард
+male	38	Барнет
+male	39	Баррет
+male	40	Барт
+male	41	Бартли
+male	42	Бакстер
+male	43	Бенедикт
+male	44	Бернард
+male	45	Бертольд
+male	46	Бертрам
+male	47	Билл
+male	48	Бонар
+male	49	Бойд
+male	50	Брендон
+male	51	Брет
+male	52	Брайан
+male	53	Брайс
+male	54	Брут
+male	55	Кадел
+male	56	Кадоган
+male	57	Сизар
+male	58	Калдерон
+male	59	Кейлеб
+male	60	Кельвин
+male	61	Камерон
+male	62	Карадок
+male	63	Карлайл
+male	64	Кармайкл
+male	65	Каспер
+male	66	Кастор
+male	67	Каван
+male	68	Седрик
+male	69	Сезар
+male	70	Чарльз
+male	71	Честер
+male	72	Крис
+male	73	Крисмас
+male	74	Кристофер
+male	75	Кларенс
+male	76	Кларк
+male	77	Клод
+male	78	Клем
+male	79	Клеменз
+male	80	Клемент
+male	81	Клинт
+male	82	Клайв
+male	83	Клоувис
+male	84	Клайд
+male	85	Колин
+male	86	Коннор
+male	87	Кормак
+male	88	Каунт
+male	89	Крейг
+male	90	Крофорд
+male	91	Криспин
+male	92	Кертис
+male	93	Калвер
+male	94	Киприан
+male	95	Сирил
+male	96	Сайрус
+male	97	Дагоберт
+male	98	Долтон
+male	99	Деймон
+male	100	Дениел
+male	101	Дарольд
+male	102	Даррел
+male	103	Дэвид
+male	104	Деккер
+male	105	Дензил
+male	106	Дерек
+male	107	Дермот
+male	108	Декстер
+male	109	Диллон
+male	110	Дилуин
+male	111	Доббин
+male	112	Доуд
+male	113	Дональд
+male	114	Донат
+male	115	Донован
+male	116	Доран
+male	117	Дугал
+male	118	Дуглас
+male	119	Дуэйн
+male	120	Дьюк
+male	121	Дункан
+male	122	Дилан
+male	123	Эдмонд
+male	124	Эдмунд
+male	125	Эдвин
+male	126	Эгберт
+male	127	Элдуин
+male	128	Элгар
+male	129	Элиот
+male	130	Элмор
+male	131	Элвин
+male	132	Эмиль
+male	133	Эмлин
+male	134	Эмрис
+male	135	Эсмонд
+male	136	Юджин
+male	137	Эвандр
+male	138	Фергус
+male	139	Фердинанд
+male	140	Финли
+male	141	Флинт
+male	142	Флойд
+male	143	Форест
+male	144	Фрэнк
+male	145	Фредерик
+male	146	Фулчер
+male	147	Галахад
+male	148	Герард
+male	149	Гарет
+male	150	Гарт
+male	151	Гэвин
+male	152	Джеффри
+male	153	Джордж
+male	154	Герайнт
+male	155	Джеральд
+male	156	Джервас
+male	157	Гилберт
+male	158	Джайлз
+male	159	Гилмор
+male	160	Гилрой
+male	161	Годфри
+male	162	Годвин
+male	163	Грант
+male	164	Грегори
+male	165	Грифин
+male	166	Густав
+male	167	Хеймиш
+male	168	Хэмлин
+male	169	Хэмонд
+male	170	Хэнк
+male	171	Харлан
+male	172	Харви
+male	173	Джем
+male	174	Хавлок
+male	175	Хейден
+male	176	Гастингс
+male	177	Гомер
+male	178	Хоуп
+male	179	Хьюберт
+male	180	Хамберт
+male	181	Хемфри
+male	182	Идрис
+male	183	Ивор
+male	184	Инграм
+male	185	Изадор
+male	186	Джейкоб
+male	187	Джеймс
+male	188	Джейфет
+male	189	Джаред
+male	190	Джейсон
+male	191	Утред
+male	192	Вир
+male	193	Верджил
+male	194	Уолтер
+male	195	Уилфорд
+male	196	Уильям
+male	197	Зак
+male	198	Нед
+male	199	Ноубл
+male	200	Найджел
+male	201	Норман
+male	202	Норрис
+male	203	Огден
+male	204	Орсон
+male	205	Орвал
+male	206	Освальд
+male	207	Оуэн
+male	208	Патрик
+male	209	Пол
+male	210	Пелем
+male	211	Пелегрим
+male	212	Питер
+male	213	Филим
+male	214	Филип
+male	215	Фибус
+male	216	Пирс
+male	217	Квентин
+male	218	Рэнд
+male	219	Размус
+male	220	Раймонд
+male	221	Ричард
+male	222	Роберт
+male	223	Роджер
+male	224	Ромео
+male	225	Роури
+male	226	Рассел
+male	227	Синклер
+male	228	Сивард
+male	229	Сеймор
+male	230	Шон
+male	231	Сильван
+male	232	Саймон
+male	233	Стен
+male	234	Стивен
+male	235	Толбот
+male	236	Танкред
+male	237	Тейлор
+male	238	Теренс
+male	239	Теодор
+male	240	Тирон
+male	241	Тимоти
+male	242	Тод
+male	243	Травис
+male	244	Трент
+male	245	Трой
+male	246	Трут
+male	247	Джермин
+male	248	Джоу
+male	249	Джоуб
+male	250	Джоуди
+male	251	Джозеф
+male	252	Джош
+male	253	Джастин
+male	254	Кейн
+male	255	Келвин
+male	256	Кендрик
+male	257	Кеннет
+male	258	Кент
+male	259	Крейг
+male	260	Локлан
+male	261	Ламберт
+male	262	Лоренс
+male	263	Леджер
+male	264	Лерой
+male	265	Ллойд
+male	266	Луи
+male	267	Лукас
+male	268	Лютер
+male	269	Мак
+male	270	Мэл
+male	271	Малколм
+male	272	Марк
+male	273	Мерион
+male	274	Мартин
+male	275	Марвин
+male	276	Мэтью
+male	277	Матт
+male	278	Макс
+male	279	Мейнард
+male	280	Мик
+male	281	Майлз
+male	282	Митчелл
+male	283	Морган
+male	284	Морт
+male	285	Майкл
+male	286	Мердок
+male	287	Натан
+male	288	Нейт
+male	289	Нил
+male	290	Герман
+male	291	Франц
+male	292	Рудольф
+male	293	Клаус
+male	294	Матиус
+male	295	Готлоб
+male	296	//
+female	0	//
+female	1	Адалина
+female	2	Белинда
+female	3	Ромина
+female	4	Санди
+female	5	Маргарет
+female	6	Джинджер
+female	7	Донна
+female	8	Карла
+female	9	Эмили
+female	10	Акилла
+female	11	Адалина
+female	12	Аделина
+female	13	Агата
+female	14	Агнес
+female	15	Алитея
+female	16	Алексия
+female	17	Алисия
+female	18	Альма
+female	19	Алмида
+female	20	Амабель
+female	21	Амалия
+female	22	Аманда
+female	23	Анабель
+female	24	Андрина
+female	25	Анита
+female	26	Атина
+female	27	Барбара
+female	28	Бэтти
+female	29	Беатрис
+female	30	Берта
+female	31	Берил
+female	32	Бренда
+female	33	Бриджит
+female	34	Силия
+female	35	Камилла
+female	36	Карлин
+female	37	Кэрол
+female	38	Кассандра
+female	39	Карис
+female	40	Шарлотт
+female	41	Черил
+female	42	Клэр
+female	43	Кларибел
+female	44	Кларинда
+female	45	Кобина
+female	46	Колетт
+female	47	Корнелия
+female	48	Дейзи
+female	49	Дарла
+female	50	Дебора
+female	51	Десима
+female	52	Дидра
+female	53	Делайла
+female	54	Долорес
+female	55	Дениз
+female	56	Диттани
+female	57	Дорис
+female	58	Дороти
+female	59	Истер
+female	60	Эдит
+female	61	Элеанор
+female	62	Элфин
+female	63	Элфрида
+female	64	Эльма
+female	65	Эразма
+female	66	Эрмина
+female	67	Эстер
+female	68	Юфань
+female	69	Ивлин
+female	70	Фабия
+female	71	Фиона
+female	72	Флора
+female	73	Фрида
+female	74	Галатея
+female	75	Гарнет
+female	76	Глэдис
+female	77	Глория
+female	78	Изольда
+female	79	Голда
+female	80	Джейд
+female	81	Грейс
+female	82	Гриссел
+female	83	Хедер
+female	84	Джанет
+female	85	Джанин
+female	86	Хайди
+female	87	Хелен
+female	88	Хилари
+female	89	Айлина
+female	90	Ильма
+female	91	Ингрид
+female	92	Изабель
+female	93	Мелроуз
+female	94	Мерл
+female	95	Мирабель
+female	96	Моника
+female	97	Ненси
+female	98	Неста
+female	99	Норин
+female	100	Оливия
+female	101	Уна
+female	102	Памела
+female	103	Пола
+female	104	Полин
+female	105	Перл
+female	106	Персис
+female	107	Филлис
+female	108	Рейгал
+female	109	Ребекка
+female	110	Рода
+female	111	Робина
+female	112	Розабель
+female	113	Розанна
+female	114	Роксана
+female	115	Сабина
+female	116	Салва
+female	117	Саманта
+female	118	Скарлет
+female	119	Селина
+female	120	Джуэл
+female	121	Джилл
+female	122	Джоанн
+female	123	Джолин
+female	124	Джудит
+female	125	Кара
+female	126	Кейт
+female	127	Кэтлин
+female	128	Кейти
+female	129	Келли
+female	130	Ким
+female	131	Кристин
+female	132	Лейна
+female	133	Лорин
+female	134	Лия
+female	135	Лила
+female	136	Лилия
+female	137	Лайда
+female	138	Лилиан
+female	139	Линда
+female	140	Лорна
+female	141	Лорейн
+female	142	Луиза
+female	143	Лусия
+female	144	Мейбл
+female	145	Мэй
+female	146	Мэгги
+female	147	Мардж
+female	148	Марта
+female	149	Матильда
+female	150	Меган
+female	151	Веста
+female	152	Вида
+female	153	Уитни
+female	154	Шарлин
+female	155	Шила
+female	156	Сибил
+female	157	Синди
+female	158	София
+female	159	Стефани
+female	160	Стелла
+female	161	Сьюзан
+female	162	Талая
+female	163	Тельма
+female	164	Трейси
+female	165	Вельма
+female	166	//
+surname	0	//
+surname	1	Рой
+surname	2	Макперсон
+surname	3	Мортимер
+surname	4	Хэлвиг
+surname	5	Бэйли
+surname	6	Эллиот
+surname	7	Фремптон
+surname	8	Грэнвил
+surname	9	Вернон
+surname	10	Карлтон
+surname	11	Стэнсвилд
+surname	12	Браниген
+surname	13	Клэйтон
+surname	14	Олстон
+surname	15	Апплтон
+surname	16	Баркли
+surname	17	Барлоу
+surname	18	Бедфорд
+surname	19	Бентон
+surname	20	Баркли
+surname	21	Блейн
+surname	22	Брент
+surname	23	Бруэр
+surname	24	Брок
+surname	25	Брукс
+surname	26	Колверт
+surname	27	Картер
+surname	28	Чарлтон
+surname	29	Клейтон
+surname	30	Клиффорд
+surname	31	Клифтон
+surname	32	Коулман
+surname	33	Конвей
+surname	34	Корбетт
+surname	35	Даллас
+surname	36	Дейл
+surname	37	Дейвис
+surname	38	Делмар
+surname	39	Дентон
+surname	40	Дезмонт
+surname	41	Дадли
+surname	42	Эдсон
+surname	43	Эджертон
+surname	44	Элдон
+surname	45	Эллзуэрт
+surname	46	Элвуд
+surname	47	Эмерсон
+surname	48	Эммет
+surname	49	Фарли
+surname	50	Фарман
+surname	51	Флетчер
+surname	52	Фостер
+surname	53	Фриман
+surname	54	Раш
+surname	55	Райан
+surname	56	Сандфорд
+surname	57	Саксон
+surname	58	Шелдон
+surname	59	Шепард
+surname	60	Шеридан
+surname	61	Шерман
+surname	62	Шервуд
+surname	63	Спенсер
+surname	64	Стаффорд
+surname	65	Стенли
+surname	66	Сампер
+surname	67	Торп
+surname	68	Терман
+surname	69	Уолфорд
+surname	70	Аптон
+surname	71	Вернон
+surname	72	Уэйд
+surname	73	Гэйл
+surname	74	Гардинер
+surname	75	Гарфилд
+surname	76	Гарленд
+surname	77	Гиффорд
+surname	78	Гленн
+surname	79	Гордон
+surname	80	Шауер
+surname	81	Грейди
+surname	82	Грейм
+surname	83	Грин
+surname	84	Гренвилл
+surname	85	Глоувер
+surname	86	Хедли
+surname	87	Холден
+surname	88	Харкорт
+surname	89	Харди
+surname	90	Харлоу
+surname	91	Хармон
+surname	92	Харрис
+surname	93	Хартли
+surname	94	Хейли
+surname	95	Хиткоут
+surname	96	Хейвуд
+surname	97	Холленд
+surname	98	Хадсон
+surname	99	Хайман
+surname	100	Хантер
+surname	101	Джефферсон
+surname	102	Джедсон
+surname	103	Кендэл
+surname	104	Кентон
+surname	105	Кимберли
+surname	106	Керби
+surname	107	Лейн
+surname	108	Лейтон
+surname	109	Монро
+surname	110	Мортон
+surname	111	Мунроу
+surname	112	Нельсон
+surname	113	Невил
+surname	114	Найлз
+surname	115	Оукли
+surname	116	Палмер
+surname	117	Паркер
+surname	118	Пенроуз
+surname	119	Пейтон
+surname	120	Портер
+surname	121	Прентис
+surname	122	Радфорд
+surname	123	Ролстон
+surname	124	Райли
+surname	125	Ройс
+surname	126	Леннокс
+surname	127	Лесли
+surname	128	Лестер
+surname	129	Линвуд
+surname	130	Лоуган
+surname	131	Лоуэлл
+surname	132	Лайл
+surname	133	Лайман
+surname	134	Линдон
+surname	135	Мадисон
+surname	136	Мансел
+surname	137	Марлоу
+surname	138	Мейсон
+surname	139	Мелвин
+surname	140	Милберн
+surname	141	Милфорд
+surname	142	Милтон
+surname	143	Йохен
+surname	144	Геллер
+surname	145	Шнек
+surname	146	Хайнце
+surname	147	Вайрих
+surname	148	Шорич
+surname	149	Бреннер
+surname	150	Койвер
+surname	151	Вайц
+surname	152	Шаубэ
+surname	153	Штейцен
+surname	154	Бахман
+surname	155	Виез
+surname	156	Хансен
+surname	157	Вернер
+surname	158	//
+monster_first	0	//
+monster_first	1	Ад
+monster_first	2	Ах
+monster_first	3	Аб
+monster_first	4	Абр
+monster_first	5	Адр
+monster_first	6	Аж
+monster_first	7	Б
+monster_first	8	Бр
+monster_first	9	Бл
+monster_first	10	Бод
+monster_first	11	Берр
+monster_first	12	Бор
+monster_first	13	Бах
+monster_first	14	Бин
+monster_first	15	Бед
+monster_first	16	Блуд
+monster_first	17	Быд
+monster_first	18	Бык
+monster_first	19	В
+monster_first	20	Вр
+monster_first	21	Вл
+monster_first	22	Вад
+monster_first	23	Вах
+monster_first	24	Вук
+monster_first	25	Вец
+monster_first	26	Вих
+monster_first	27	Вз
+monster_first	28	Г
+monster_first	29	Гр
+monster_first	30	Гл
+monster_first	31	Гн
+monster_first	32	Гад
+monster_first	33	Гуж
+monster_first	34	Геб
+monster_first	35	Гип
+monster_first	36	Дус
+monster_first	37	Дед
+monster_first	38	Дыр
+monster_first	39	Ен
+monster_first	40	Ех
+monster_first	41	Ж
+monster_first	42	Жр
+monster_first	43	Жл
+monster_first	44	Жок
+monster_first	45	Жас
+monster_first	46	З
+monster_first	47	Зр
+monster_first	48	Зд
+monster_first	49	Зед
+monster_first	50	Зух
+monster_first	51	Ид
+monster_first	52	Ир
+monster_first	53	К
+monster_first	54	Кл
+monster_first	55	Кр
+monster_first	56	Код
+monster_first	57	Кеб
+monster_first	58	Л
+monster_first	59	Леш
+monster_first	60	Луц
+monster_first	61	Ляд
+monster_first	62	М
+monster_first	63	Мр
+monster_first	64	Мух
+monster_first	65	Мл
+monster_first	66	Меш
+monster_first	67	Н
+monster_first	68	Нед
+monster_first	69	Нуб
+monster_first	70	Нез
+monster_first	71	Об
+monster_first	72	Ох
+monster_first	73	Орд
+monster_first	74	П
+monster_first	75	Пр
+monster_first	76	Пл
+monster_first	77	Пуд
+monster_first	78	Пав
+monster_first	79	Плев
+monster_first	80	Прен
+monster_first	81	Р
+monster_first	82	Руд
+monster_first	83	Реж
+monster_first	84	Раз
+monster_first	85	С
+monster_first	86	Ск
+monster_first	87	Ст
+monster_first	88	Сл
+monster_first	89	Сад
+monster_first	90	Сож
+monster_first	91	Т
+monster_first	92	Тр
+monster_first	93	Тук
+monster_first	94	Таб
+monster_first	95	Тал
+monster_first	96	Тех
+monster_first	97	Терр
+monster_first	98	Ух
+monster_first	99	Уж
+monster_first	100	Ур
+monster_first	101	Урд
+monster_first	102	Урб
+monster_first	103	Уд
+monster_first	104	Уб
+monster_first	105	Ф
+monster_first	106	Фр
+monster_first	107	Фл
+monster_first	108	Фуд
+monster_first	109	Фыр
+monster_first	110	Х
+monster_first	111	Хам
+monster_first	112	Хр
+monster_first	113	Хл
+monster_first	114	Худ
+monster_first	115	Хед
+monster_first	116	Хрын
+monster_first	117	Хрыс
+monster_first	118	Хреб
+monster_first	119	Хляд
+monster_first	120	Цеп
+monster_first	121	Цан
+monster_first	122	Цыр
+monster_first	123	Цуг
+monster_first	124	Цен
+monster_first	125	Цар
+monster_first	126	Ч
+monster_first	127	Чед
+monster_first	128	Чм
+monster_first	129	Чос
+monster_first	130	Чох
+monster_first	131	Ш
+monster_first	132	Шр
+monster_first	133	Шл
+monster_first	134	Шах
+monster_first	135	Шуб
+monster_first	136	Шек
+monster_first	137	Шум
+monster_first	138	Шиб
+monster_first	139	Эх
+monster_first	140	Эд
+monster_first	141	Юз
+monster_first	142	Юб
+monster_first	143	Юг
+monster_first	144	Ях
+monster_first	145	Яд
+monster_first	146	Яг
+monster_first	147	Яб
+monster_first	148	//
+monster_middle	0	//
+monster_middle	1	а
+monster_middle	2	ара
+monster_middle	3	аба
+monster_middle	4	аса
+monster_middle	5	ага
+monster_middle	6	аге
+monster_middle	7	але
+monster_middle	8	азе
+monster_middle	9	аду
+monster_middle	10	ади
+monster_middle	11	ака
+monster_middle	12	ало
+monster_middle	13	адо
+monster_middle	14	ако
+monster_middle	15	адре
+monster_middle	16	анте
+monster_middle	17	анто
+monster_middle	18	абро
+monster_middle	19	е
+monster_middle	20	еда
+monster_middle	21	ене
+monster_middle	22	еле
+monster_middle	23	ека
+monster_middle	24	есо
+monster_middle	25	епо
+monster_middle	26	и
+monster_middle	27	иле
+monster_middle	28	иба
+monster_middle	29	идро
+monster_middle	30	ило
+monster_middle	31	име
+monster_middle	32	иво
+monster_middle	33	ибе
+monster_middle	34	о
+monster_middle	35	оба
+monster_middle	36	обе
+monster_middle	37	обо
+monster_middle	38	орха
+monster_middle	39	орде
+monster_middle	40	оса
+monster_middle	41	оне
+monster_middle	42	орка
+monster_middle	43	ове
+monster_middle	44	оде
+monster_middle	45	ода
+monster_middle	46	у
+monster_middle	47	ука
+monster_middle	48	убра
+monster_middle	49	уни
+monster_middle	50	удо
+monster_middle	51	ухо
+monster_middle	52	уско
+monster_middle	53	узо
+monster_middle	54	узле
+monster_middle	55	уво
+monster_middle	56	ува
+monster_middle	57	уда
+monster_middle	58	удо
+monster_middle	59	//
+monster_last	0	//
+monster_last	1	б
+monster_last	2	бей
+monster_last	3	бош
+monster_last	4	буш
+monster_last	5	в
+monster_last	6	в
+monster_last	7	в
+monster_last	8	вр
+monster_last	9	вар
+monster_last	10	вер
+monster_last	11	ван
+monster_last	12	вал
+monster_last	13	веш
+monster_last	14	г
+monster_last	15	гр
+monster_last	16	гад
+monster_last	17	гем
+monster_last	18	геш
+monster_last	19	гум
+monster_last	20	д
+monster_last	21	др
+monster_last	22	доб
+monster_last	23	дор
+monster_last	24	дах
+monster_last	25	л
+monster_last	26	лак
+monster_last	27	лог
+monster_last	28	леш
+monster_last	29	леп
+monster_last	30	лес
+monster_last	31	лос
+monster_last	32	лаг
+monster_last	33	лаб
+monster_last	34	лук
+monster_last	35	лут
+monster_last	36	лис
+monster_last	37	лип
+monster_last	38	лид
+monster_last	39	линк
+monster_last	40	ланк
+monster_last	41	лунг
+monster_last	42	лей
+monster_last	43	лай
+monster_last	44	м
+monster_last	45	мак
+monster_last	46	мал
+monster_last	47	мас
+monster_last	48	марк
+monster_last	49	мальк
+monster_last	50	меш
+monster_last	51	мес
+monster_last	52	мел
+monster_last	53	мук
+monster_last	54	муш
+monster_last	55	мунк
+monster_last	56	монк
+monster_last	57	морк
+monster_last	58	молк
+monster_last	59	мой
+monster_last	60	май
+monster_last	61	н
+monster_last	62	нал
+monster_last	63	нас
+monster_last	64	навк
+monster_last	65	найк
+monster_last	66	ней
+monster_last	67	неб
+monster_last	68	п
+monster_last	69	пор
+monster_last	70	пек
+monster_last	71	пей
+monster_last	72	пес
+monster_last	73	р
+monster_last	74	рг
+monster_last	75	с
+monster_last	76	т
+monster_last	77	тер
+monster_last	78	тор
+monster_last	79	таб
+monster_last	80	туш
+monster_last	81	х
+monster_last	82	хр
+monster_last	83	хар
+monster_last	84	хл
+monster_last	85	ш
+monster_last	86	//
+fixed	0	Джордж Банхрус
+fixed	1	Самания Ролс
+fixed	2	Хьюго Бод
+fixed	3	Сьюзан Голд
+fixed	4	Саймон Пайк
+fixed	5	Анита Томпсон
+fixed	6	Эндрю Бамбх
+fixed	7	Сола Маркес
+fixed	8	Квентин Дорбун
+fixed	9	Сеймур Ботус
+fixed	10	Сара Боннор
+fixed	11	Альфред Кромвель
+fixed	12	Дин Габбе
+fixed	13	Дорис Найт
+fixed	14	Сэмюэл Нектарус
+fixed	15	Джордж Башнер
+fixed	16	Альма Мэддокс
+fixed	17	Алан По
+fixed	18	Клод Одоро
+fixed	19	Грейс Полянски
+fixed	20	Джастин Леран
+fixed	21	Ян Кадарски
+fixed	22	Мария Ферстинг
+fixed	23	Клара Родригес 
+fixed	24	Ник Хадсон
+fixed	25	Марк Клейтон
+fixed	26	Дерек Арено
+fixed	27	Жозефина Ланнет
+fixed	28	Кристина Стадель
+fixed	29	Крейг Долтон
+fixed	30	Жак Пельтье
+fixed	31	Джон Хорман
+fixed	32	Эрик Ротт
+fixed	33	Глория Астеран
+fixed	34	Эльма Каренсен
+fixed	35	Ненси Эмеральд
+fixed	36	Жаклин Демерте
+fixed	37	Оливия Терен
+fixed	38	Дебора Маклейн
+fixed	39	Девид Катарски
+fixed	40	Ли Янг
+fixed	41	Нил Тарант
+fixed	42	Пол Маклауд
+fixed	43	Мак Холханонгер
+fixed	44	Сара Оболенски
+fixed	45	Майя Йойоус
+fixed	46	Бен Мамуба
+fixed	47	Эмиль Клозе
+fixed	48	Лей Пурчард
+fixed	49	Жан Пулье
+fixed	50	Силия Майтон
+fixed	51	Роберт Борбес
+fixed	52	Джеймс Пойсон
+fixed	53	Делла Воровски
+fixed	54	Нелли Матерсон
+fixed	55	Йогард Род
+fixed	56	Нейл Пупински
+fixed	57	Кларисса Самсонсон
+fixed	58	Ванесса Ламаненкене
+fixed	59	Самуэль Уйкаюк
+fixed	60	Дарт Ведернис
+fixed	61	Ирида Кейлок
+fixed	62	Джессика Фитнеляйне
+fixed	63	Элемир Бакерус
+fixed	66	Адам Парски
+fixed	67	Дейв Лампардо
+fixed	100	Джелай Бабуно
+fixed	101	Джон Рамино
+fixed	102	Лайон Пордел
+fixed	103	Бенджамин Симпсон
+fixed	104	Майкл Бинер
+fixed	105	Скотт Фугас
+fixed	106	Джеки Файн
+fixed	107	Боб Бонбораус
+fixed	108	Анагорад Каратагор
+fixed	109	Лабанар Саранаман
+fixed	110	Капо Душанадес
+fixed	111	Ивален Ханаред
+fixed	112	Карамил Белендо
+fixed	113	Тенус Харбаланзо
+fixed	114	Манокар Арабрахнар
+fixed	115	Сандал Нагорадус
+fixed	120	Дидье Дьюсак
+fixed	121	Камилус Торогус
+fixed	122	Джордан Базиро
+fixed	123	Кевин Дольтер
+fixed	124	Рамон Ганульо
+fixed	125	Тимоти Фолаун
+fixed	126	Рональд Буш
+fixed	127	Сеймур Хеффер
+fixed	128	Жан Фале
+fixed	129	Боб Дугинос
+fixed	130	Жак Лье
+fixed	131	Марсель Дарсо
+fixed	132	Бенедикт Кельвин
+fixed	133	Парис Лемон
+fixed	134	Люк Роусон
+fixed	135	Чарльз Остин
+fixed	136	Марта Маллей
+fixed	137	Сара Иден
+fixed	138	Сельма Рагель
+fixed	139	Дейзи МакТолен
+fixed	140	Ирма Талес
+fixed	141	Дженни Барок
+fixed	142	Роза Кларенс
+fixed	143	Клара Розенс
+fixed	144	Лина Паркер
+fixed	145	Креола Аурунус
+fixed	146	Катрин Рочестер
+fixed	147	Сатина Магалли
+fixed	148	Вирджиния Йорк
+fixed	149	Гертруда Шлоссен
+fixed	150	Темпора Темпус
+fixed	151	Магина Ламандер
+fixed	152	Гийом Агнуш
+fixed	153	Эдвин Тирс
+fixed	154	Лайон Поддел
+fixed	155	Джеймс Кадд
+fixed	156	Донат Хьюберт
+fixed	157	Элгар Паппер
+fixed	158	Эмиль Фьючер
+fixed	159	Грифин Той
+fixed	160	Зак Папперс
+fixed	161	Нед Санд
+fixed	162	Филип Октавел
+fixed	163	Шон Пен
+fixed	164	Лукас Арчер
+fixed	165	Майкл Бор
+fixed	168	Женева Маллет
+fixed	169	Дебора Ономанс
+fixed	170	Полина Фергюссон
+fixed	171	Биба Далтон
+fixed	172	Кара Мардок
+fixed	173	Лора Лайонс
+fixed	174	Эклера Тарантон
+fixed	175	Ванда Рамонс
+fixed	176	Фабия Нандор
+fixed	177	Изольда Рубальски
+fixed	178	Альбина Аннер
+fixed	179	Алиса Дюшер
+fixed	180	Синтия Самонс
+fixed	181	Терра Лайн
+fixed	182	Роджер Хаггар
+fixed	183	Амелия Саймонс
+fixed	184	Рамина Монд
+fixed	185	Бенарадин Маракантар
+fixed	186	Абдул Алибандан
+fixed	200	Фредди Мальк
+fixed	201	Скотт Фолк
+fixed	202	Базиль Нозес
+fixed	203	Жан Кельвин
+fixed	204	Макс Эймон
+fixed	205	Дилан Харансон
+fixed	206	Эдмунд Энвельд
+fixed	207	Унгарт Бакт
+fixed	250	Пью Барнс
+fixed	251	Лаки Мангус
+fixed	252	Фредерик Строрн
+fixed	253	Феликс Дерегенерато
+fixed	254	Марк Зандерлос
+fixed	255	Рой Фугандт
+fixed	270	Мартин Иден
+fixed	271	Ральф Лайон
+fixed	272	Джек Эванс
+fixed	273	Брюс Алвер
+fixed	274	Чак Уоллес
+fixed	275	Саймон Олди
+fixed	276	Пол Мови
+fixed	277	Томас Гловер
+fixed	299	Капитан Алан Барклай
+fixed	300	Эдвин Феронье
+fixed	301	Джон Дравор
+fixed	302	Макс Клейтон
+fixed	303	Перри Брук
+fixed	304	Рик Барсон
+fixed	305	Рональд Армански
+fixed	306	Барри Торсон
+fixed	307	Ян МакМилтон
+fixed	308	Дональд Сандерс
+fixed	309	Алекс Ульман
+fixed	310	Жак Пергисон
+fixed	311	Майкл Глеймор
+fixed	312	Дэниел Кадар
+fixed	313	Крейг Денфорд
+fixed	314	Эдвард Кассор
+fixed	315	Брик Ланкер
+fixed	316	Хэнк Элиот
+fixed	317	Джеффри Райдер
+fixed	318	Пьер Вайдере
+fixed	319	Максимилиан Фените
+fixed	320	Артур Гард
+fixed	321	Марк Раш
+fixed	322	Герхард Шадерман
+fixed	323	Нард Гарас
+fixed	324	Беннет Дин
+fixed	325	Рис Дерби
+fixed	326	Остин Валек
+fixed	327	Джеф Кирк
+fixed	328	Клаус Феннель
+fixed	329	Оркус Мантоблас
+fixed	330	Ньюбус Мантоблас
+fixed	331	Хай Мантоблас
+fixed	332	Глеб Укупски
+fixed	333	Мартин Хип
+fixed	334	Юджин Бебей
+fixed	335	Габриель Лем
+fixed	336	Сеймур Йоданус
+fixed	337	Чарльз Рей
+fixed	390	Кларк Хамметт
+fixed	391	Ларс Зульрих
+fixed	392	Джеймс Хэтбилд
+fixed	393	Клифф Бимтон
+fixed	400	Эвен Соу
+fixed	401	Маршан Бусико
+fixed	402	Лесли Нольсен
+fixed	403	Аминик Айон
+fixed	404	Хебеш Дантар
+fixed	405	Эдгар Гуверер
+fixed	406	Дамбер Данадон
+fixed	407	Юджин Зеленски
+fixed	408	Камил Ростон
+fixed	409	Криг Дарелвуд
+fixed	410	Эмиль Картоне
+fixed	411	Джорд Сармаран
+fixed	412	Беннет Макфрансен
+fixed	413	Саул Кензер
+fixed	414	Рэм Пенго
+fixed	415	Олаф Юставсон
+fixed	416	Жак Лавезье
+fixed	417	Лукиас Амонос
+fixed	418	Пелепос Радокис
+fixed	419	Микус Галактос 
+fixed	420	Дед Мороз
+fixed	421	Дарья
+fixed	422	Медарья
+fixed	423	Светлана
+fixed	424	Де Владос
+fixed	425	Корбен Денвер
+fixed	426	Инара Серра
+fixed	427	Мик Ричардс
+fixed	428	Гудвин Хьюз
+fixed	429	Аделина Тэм
+fixed	430	Кейли Фрай
+fixed	431	Рик Брэнсон
+fixed	432	Мэри Нокс
+fixed	433	Билл Тернер
+fixed	434	Линус Балмер
+fixed	435	Элис Фурье
+fixed	436	Мэл Рейнольдс
+fixed	437	Клайв Рикман
+fixed	439	Йоулупукки
+fixed	440	Санта-Клаус
+fixed	441	Дед Мороз
+fixed	442	Шэнь Дань Лаожэнь
+fixed	460	Гарт Силлер
+fixed	461	Глен Блосс
+fixed	462	Крег Наттер
+fixed	463	Тан Катчер
+fixed	464	Билл Оузноморд
+fixed	465	Фил Плакер
+fixed	466	Джошуа Хелтер
+fixed	467	Дэм Краккер
+fixed	468	Шон Смарт
+fixed	469	Бэб Хмарис
+fixed	470	Бенджамин Губьен
+fixed	471	Кунст Магирер
+fixed	472	Чак Лойд
+fixed	473	Дэвид Коммон
+fixed	480	Барт Миллер
+fixed	481	Крис Кросс
+fixed	482	Брэд Баттер
+fixed	483	Шарп Хантер
+fixed	484	Фил Оакенфилд
+fixed	485	Рейв Слоттер
+fixed	486	Ирвин Нетралс
+fixed	487	Брэм Стиллер
+fixed	488	Генри Стронг
+fixed	489	Абрахам Стейр
+fixed	490	Роджер Смит
+fixed	491	Арт Кендальф
+fixed	492	Райс Корпс
+fixed	493	Коннор Гард
+fixed	494	Шорри Вариос
+fixed	495	Мастер Кипт
+fixed	496	Мастер Диргаш
+fixed	497	Сэм Килаут
+fixed	498	Джейти Норко
+fixed	500	Ромул Канибус
+fixed	501	Аллан Мамнок
+fixed	502	Джером Лежар
+fixed	503	Годфирд Сеймак
+fixed	504	Рейнольд Рейган
+fixed	505	Джабраил Даматакар
+fixed	506	Кельвин Биг
+fixed	507	Рекс Скаут
+fixed	599	Бреонар
+legacy_count	0	ус
+legacy_count	1	08 Квентин Дорбун
+legacy_count	2	ркес
+legacy_count	3	07 Сола Маркес
+legacy_count	4	2 Хьюго Бод
+legacy_count	5	лд

@@ -1,0 +1,6 @@
+variant	zone	origin_x	origin_z	minimum_x	maximum_x	minimum_z	maximum_z	border_fade	sky_fog_alpha	fog_near	fog_far
+base	0	0	0	1450	1750	-350	-50	70	0.98	20	100
+base	1	0	0	2450	2750	1450	1750	70	1	10	50
+base	2	0.0	0.0	-4100.0	4100.0	-4100.0	4100.0	0.0	0	40	130
+haron	0	0	0	0	0	0	0	10	1	40	130
+haron	1	0.0	0.0	-4100.0	4100.0	-4100.0	4100.0	0.0	0	40	130

@@ -1,0 +1,234 @@
+model	lod_distance	lod_power	shadow_fade	shadow_scale	shadow_spread	landscape_shadow_alpha	vegetation_kind	ground_y	tree_dead_radius	tree_phase_multiplier
+ct_ubag	6									
+crt60				6						
+crt60a				6						
+crt61				7						
+crt61a				7						
+crt61b				7						
+crt62				8						
+crt63				8						
+crt64				8						
+crt64a				8						
+crt64b				8						
+crt64c				8						
+crt64d				8						
+crt10				6						
+crt10a				6						
+crt10b				6						
+crt10c				8						
+crt14				5						
+crt14a				5						
+crt14b				5						
+crt14c				5						
+crt14d				5						
+crt14e				5						
+crt56				8						
+crt56a				8						
+crt56b				8						
+crt57				8						
+crt59				5						
+crt59a				6						
+npc33e				1						
+npc60f				1						
+npc80				1						
+npc80a				1						
+npc63c				1						
+npc66				3						
+npc66a				3						
+npc66b				3						
+npc66c				3						
+npc67				2						
+npc67a				2						
+npc61				8						
+npc61a				8						
+npc61b				8						
+npc61c				8						
+crt13				6						
+crt13a				6						
+crt13b				6						
+crt13c				6						
+crt13d				6						
+crt13e				6						
+crt13f				6						
+crt55				8						
+crt55a				8						
+crt55b				8						
+crt55c				8						
+crt12				4						
+crt12a				4						
+crt12b				4						
+crt12c				4						
+crt12d				4						
+crt01				11						
+crt01a				11						
+crt01b				11						
+crt01c				11						
+crt01d				11						
+crt01f				11						
+crt01g				11						
+crt01h				14						
+crt01i				14						
+crt01j				30						
+crt01k				30						
+crt52				12						
+crt52a				12						
+crt52b				12						
+crt52c				12						
+crt53				5						
+crt53a				6						
+crt53b				8						
+crt54				12						
+crt54a				12						
+crt54b				12						
+crt02				5						
+crt03				5						
+crt04				2						
+crt05				3						
+crt06				10						
+crt07				3						
+crt07a				3						
+crt07b				3						
+crt07c				3						
+crt07d				3						
+crt07e				3						
+crt07f				6						
+crt51				5						
+crt51a				5						
+crt51b				5						
+crt51c				5						
+crt51d				5						
+crt11				3						
+crt11a				3						
+crt11b				3						
+crt11c				3						
+crt11d				3						
+crt11e				3						
+npc40				4						
+npc40a				4						
+npc40b				4						
+npc40c				4						
+npc47				3.5						
+npc47a				3.5						
+npc47b				3.5						
+npc47c				3.5						
+npc50d				5						
+npc55				3.5						
+npc55a				3.5						
+npc55b				3.5						
+npc55c				3.5						
+npc55d				7						
+npc59				3.5						
+char04	0.5			1.8						
+char05	0.5			1.8						
+char13	0.5			1.8						
+char17	0.5			1.8						
+char19	0.5			1.8						
+char22	0.5			1.8						
+char23	0.5			1.8						
+char25	0.5			1.8						
+char26	0.5			1.8						
+char27	0.5			1.8						
+char32	0.5			1.8						
+grass1	0.6									
+grass1_11							0			
+grass1_12							0			
+grass1_13							0			
+grass1_21							0			
+grass1_22							0			
+grass1_31							0			
+grass1_32							0			
+grass2_11							0			
+grass2_21							0			
+grass2_31							0			
+grass000							0			
+grass000s							0			
+grass001							0			
+grass001s							0			
+grass002							0			
+grass002s							0			
+grass003							0			
+grass003s							0			
+grass004							0			
+grass004s							0			
+grass005							0			
+grass005s							0			
+grass006							0			
+grass006s							0			
+grass007							0			
+grass007s							0			
+grass008							0			
+grass008s							0			
+grass009							0			
+grass009s							0			
+grass010							0			
+grass010s							0			
+grass011							0			
+grass011s							0			
+grass012							0			
+grass012s							0			
+grass013							0			
+grass013s							0			
+grass014							0			
+grass014s							0			
+grass015							0			
+grass015s							0			
+grass016							0			
+grass016s							0			
+grass017							0			
+grass017s							0			
+grass018							0			
+grass018s							0			
+grass100							0			
+grass100s							0			
+grass101							0			
+grass101s							0			
+grass102							0			
+grass102s							0			
+grass_s00							0			
+grass_s01							0			
+grass_s02							0			
+grass_s03							0			
+flower1_11							1			
+flower1_21							1			
+flower1_31							1			
+flower1_41							1			
+flower1_51							1			
+flower1_61							1			
+cc_grass1							2			
+cc_grass2							2			
+cc_grass3							2			
+kamysh1							2			
+kamysh2							2			
+kamysh3							2	-6.4		
+tn2_fl1							2			
+tn2_fl2							2			
+tree11							3		1.5	10
+tree12							3		1.5	10
+tree13							3		1.5	10
+tree1_1							3		5.0	1
+tree4_1							3		1.0	10
+tree4_10s							3		1.0	10
+tree4_11s							3		1.0	10
+tree4_2							3		1.0	10
+tree4_3							3		1.0	10
+tree4_4							3		1.0	10
+tree4_5							3		1.0	10
+tree4_6							3		1.0	10
+tree4_7s							3		1.0	10
+tree4_8s							3		1.0	10
+tree4_9s							3		1.0	10
+tree6_10							3		1.7	10
+tree6_11							3		1.7	10
+tree6_12							3		1.7	10
+tree6_14							3		1.7	10
+tree_01m							3		1.8	10
+tree_02m							3		0.5	10
+tree_05							3		2.6	10
+tree_test							3		2.6	10
+tree_d01							3		2.6	10
+tree_d02							3		2.6	10
+tree_d03							3		2.6	10
+grass_02m							3		0.5	10
+tree700	0.4	0.2								
+zeppilin	0.15									
+relic	0.3									

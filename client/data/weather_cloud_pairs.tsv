@@ -1,0 +1,14 @@
+variant	pair	primary	secondary
+base	0	clouds	
+base	1	clouds2	clouds2a
+base	2	clouds3	
+base	3	clouds4	
+base	4	clouds6	clouds6a
+base	5		clouds7
+base	6	clouds9	clouds9a
+base	7	clouds10	clouds10a
+base	8	clouds11	clouds11a
+base	9	clouds12	clouds12a
+hr	0	clouds8	clouds8a
+hr	1	clouds3	
+hr	2	clouds4	
