@@ -1,0 +1,3 @@
+variant	horizon_r	horizon_g	horizon_b	zenith_r	zenith_g	zenith_b	fog_r	fog_g	fog_b	moon_r	moon_g	moon_b	fog_blend	stars	halo_strength	halo_scale	moon_scale
+base	57	96	130	7	16	44	32	69	96	178	216	255	0.54	0.62	0.27	4.0	0.076
+hr	72	87	137	14	16	53	48	62	104	195	212	255	0.50	0.58	0.28	4.1	0.078
