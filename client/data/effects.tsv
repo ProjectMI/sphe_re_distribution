@@ -18691,6 +18691,478 @@ effect	smoke01
 			child_ps	-1
 			texture_frame	RANDOM
 
+effect	chimney01
+	effect_def
+		effect_name	"chimney.smoke.1"
+		effect_number	11
+		effect_time	-1
+		boundbox	1.5	0.3	1.5	-1.5	-6.0	-1.5
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney1"
+	psystem_def
+		psystem_name	"Smoke_Chimney1"
+		particles_num	42
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.12
+			emit_num	0.2
+		particleborn_def
+			lifetime	160
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.3
+				rkey	1	1	0.6	1.0
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	190	182	170	150
+				key	2	0.6	225	222	215	70
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0107	-0.0022	0.0051	-0.0141	0.0051
+				rkey	1	1	-0.0069	-0.0429	-0.0069	0.0157	-0.0226	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney02
+	effect_def
+		effect_name	"chimney.smoke.2"
+		effect_number	12
+		effect_time	-1
+		boundbox	1.5	0.3	1.5	-1.5	-6.0	-1.5
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney2"
+	psystem_def
+		psystem_name	"Smoke_Chimney2"
+		particles_num	27
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.12
+			emit_num	0.14
+		particleborn_def
+			lifetime	130
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.3
+				rkey	1	1	0.5	0.85
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	205	200	192	115
+				key	2	0.6	235	233	228	53
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0096	-0.0022	0.0051	-0.0127	0.0051
+				rkey	1	1	-0.0069	-0.0386	-0.0069	0.0157	-0.0203	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney03
+	effect_def
+		effect_name	"chimney.smoke.3"
+		effect_number	13
+		effect_time	-1
+		boundbox	1.5	0.3	1.5	-1.5	-6.0	-1.5
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney3"
+	psystem_def
+		psystem_name	"Smoke_Chimney3"
+		particles_num	61
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.12
+			emit_num	0.26
+		particleborn_def
+			lifetime	190
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.3
+				rkey	1	1	0.7	1.15
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	165	160	152	175
+				key	2	0.6	205	203	198	81
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0123	-0.0022	0.0051	-0.0162	0.0051
+				rkey	1	1	-0.0069	-0.0493	-0.0069	0.0157	-0.0260	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney04
+	effect_def
+		effect_name	"chimney.smoke.4"
+		effect_number	14
+		effect_time	-1
+		boundbox	1.5	0.3	1.5	-1.5	-6.0	-1.5
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney4"
+	psystem_def
+		psystem_name	"Smoke_Chimney4"
+		particles_num	41
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.12
+			emit_num	0.18
+		particleborn_def
+			lifetime	175
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.3
+				rkey	1	1	0.65	1.1
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	180	170	158	135
+				key	2	0.6	220	214	205	63
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0112	-0.0022	0.0051	-0.0148	0.0051
+				rkey	1	1	-0.0069	-0.0450	-0.0069	0.0157	-0.0237	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney05
+	effect_def
+		effect_name	"chimney.smoke.wide.1"
+		effect_number	15
+		effect_time	-1
+		boundbox	3	0.3	3	-3	-12	-3
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney_Wide1"
+	psystem_def
+		psystem_name	"Smoke_Chimney_Wide1"
+		particles_num	102
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.9
+			emit_num	0.5
+		particleborn_def
+			lifetime	160
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.4	0.7
+				rkey	1	1	1.38	2.1
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	190	182	170	150
+				key	2	0.6	225	222	215	70
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0139	-0.0022	0.0051	-0.0183	0.0051
+				rkey	1	1	-0.0069	-0.0558	-0.0069	0.0157	-0.0294	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney06
+	effect_def
+		effect_name	"chimney.smoke.wide.2"
+		effect_number	16
+		effect_time	-1
+		boundbox	3	0.3	3	-3	-12	-3
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney_Wide2"
+	psystem_def
+		psystem_name	"Smoke_Chimney_Wide2"
+		particles_num	63
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.9
+			emit_num	0.35
+		particleborn_def
+			lifetime	130
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.4	0.7
+				rkey	1	1	1.15	1.78
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	205	200	192	115
+				key	2	0.6	235	233	228	53
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0125	-0.0022	0.0051	-0.0165	0.0051
+				rkey	1	1	-0.0069	-0.0502	-0.0069	0.0157	-0.0264	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney07
+	effect_def
+		effect_name	"chimney.smoke.wide.3"
+		effect_number	17
+		effect_time	-1
+		boundbox	3	0.3	3	-3	-12	-3
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney_Wide3"
+	psystem_def
+		psystem_name	"Smoke_Chimney_Wide3"
+		particles_num	149
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.9
+			emit_num	0.65
+		particleborn_def
+			lifetime	190
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.4	0.7
+				rkey	1	1	1.61	2.42
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	165	160	152	175
+				key	2	0.6	205	203	198	81
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0160	-0.0022	0.0051	-0.0211	0.0051
+				rkey	1	1	-0.0069	-0.0641	-0.0069	0.0157	-0.0338	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	chimney08
+	effect_def
+		effect_name	"chimney.smoke.wide.4"
+		effect_number	18
+		effect_time	-1
+		boundbox	3	0.3	3	-3	-12	-3
+		subeffect	0	EFF_PSYSTEM	"Smoke_Chimney_Wide4"
+	psystem_def
+		psystem_name	"Smoke_Chimney_Wide4"
+		particles_num	99
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.9
+			emit_num	0.45
+		particleborn_def
+			lifetime	175
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.4	0.7
+				rkey	1	1	1.49	2.31
+			color_track
+				track_num	0
+				key	0	0	139	123	107	0
+				key	1	0.15	180	170	158	135
+				key	2	0.6	220	214	205	63
+				key	3	1	240	240	240	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.0022	-0.0146	-0.0022	0.0051	-0.0192	0.0051
+				rkey	1	1	-0.0069	-0.0586	-0.0069	0.0157	-0.0308	0.0157
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
 effect	spiderman
 	effect_def
 		effect_name	"spiderman"
