@@ -1,2 +1,4 @@
 client/Error.log
 client/players/
+*.exp
+*.lib
