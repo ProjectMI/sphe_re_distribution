@@ -13068,6 +13068,7 @@ effect	mazelighting
 		effect_name	"MazeLighting"
 		effect_number	621
 		effect_time	-1
+		effect_timelimit	128
 		boundbox	3.5	3.5	3.5	-3.5	-0.5	-3.5
 		subeffect	0	EFF_PSYSTEM	"lighting"
 	psystem_def
