@@ -8193,6 +8193,55 @@ effect	healball
 			color_track	0
 			texture_frame	RANDOM
 
+effect	healballyellow
+	effect_def
+		effect_name	"heal ball yellow"
+		effect_number	212
+		effect_time	-1
+		subeffect	0	EFF_PSYSTEM	"healballyellow"
+		boundbox	0.5	0.5	0.5	-0.5	-0.5	-0.5
+		light_def
+			light_pos	0.0	-2.0	0.0
+			light_color	1560	1560	260	255
+		sound_def
+			flags	SF_PLAY_RANDOM
+			min_distance	1.0
+			max_distance	15.0
+			audio_files
+				source	0	"assets/audio/sfx/mg_heal_fly1.wav"
+				source	1	"assets/audio/sfx/mg_heal_fly2.wav"
+	psystem_def
+		psystem_name	"healballyellow"
+		particles_num	40
+		psystem_flags	PS_TRANSLATEONLY
+		self_illumination	255
+		emission_def
+			shape	EMITSHAPE_SPHERE
+			randseed	-1
+			radius	0.25
+			emit_num	1.5
+		particleborn_def
+			lifetime	25.0
+			lifetime_rf	20.0
+		texture_def
+			animspeed	0
+			texture	"fx_star"
+			blendmode	PS_BLENDADD
+		particletracks_def
+			size_track
+				track_num	0
+				key	0	0.0	0.0
+				rkey	1	1.0	0.3	0.3
+			color_track
+				track_num	0
+				key	0	0.0	250	230	0	255
+				key	1	1.0	200	200	200	0
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			texture_frame	RANDOM
+
 effect	healeff
 	effect_def
 		effect_name	"healball effect"
