@@ -9147,3 +9147,5 @@ x2_titul	4338	4338	1	Píldora del título X2 (debe estar en inventario, por 6 hora
 x2_titul	4338	4338	3	Píldora del título X2 (debe estar en inventario, por 6 horas)
 x2_titul	4344	4344	1	Píldora del título X2 (debe estar en inventario, por 12 horas)
 x2_titul	4344	4344	3	Píldora del título X2 (debe estar en inventario, por 12 horas)
+quest	-1	-1	1	clave de la misión
+quest2	-1	-1	1	clave de la misión

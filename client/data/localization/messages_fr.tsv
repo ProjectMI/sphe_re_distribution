@@ -9147,3 +9147,5 @@ x2_titul	4338	4338	1	La pilule du titre X2 (doit être dans l'inventaire, pendant
 x2_titul	4338	4338	3	La pilule du titre X2 (doit être dans l'inventaire, pendant 6 heures)
 x2_titul	4344	4344	1	La pilule du titre X2 (doit être dans l'inventaire, pendant 12 heures)
 x2_titul	4344	4344	3	La pilule du titre X2 (doit être dans l'inventaire, pendant 12 heures)
+quest	-1	-1	1	clé de mission
+quest2	-1	-1	1	clé de mission
