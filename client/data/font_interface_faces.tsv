@@ -71,3 +71,9 @@ slot	locale	name	texture	line_height	glyph_set
 13	it	fnt_sphere2	fnt_sphere1_i	14	fnt_sphere1_i
 13	pt	fnt_sphere2	fnt_sphere1_d	14	fnt_sphere1_d
 13	es	fnt_sphere2	fnt_sphere1_d	14	fnt_sphere1_d
+14	base	fnt_count	fnt_count	11	fnt_count
+14	de	fnt_count	fnt_count	11	fnt_count
+14	fr	fnt_count	fnt_count	11	fnt_count
+14	it	fnt_count	fnt_count	11	fnt_count
+14	pt	fnt_count	fnt_count	11	fnt_count
+14	es	fnt_count	fnt_count	11	fnt_count
