@@ -1,4 +1,6 @@
 client/Error.log
 client/players/
+client/shader_cache/
+client/screenshots/
 *.exp
 *.lib
