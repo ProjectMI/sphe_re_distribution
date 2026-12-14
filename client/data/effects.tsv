@@ -21003,3 +21003,1293 @@ effect	zuz4
 			select	all
 			size_track	0
 			child_ps	0
+
+effect	grasssmoulder1
+	effect_def
+		effect_name	"grass.smoulder.1"
+		effect_number	21
+		effect_time	-1
+		boundbox	1	0.3	1	-1	-2.5	-1
+		subeffect	0	EFF_PSYSTEM	"Smoulder_Smoke1"
+	psystem_def
+		psystem_name	"Smoulder_Smoke1"
+		particles_num	18
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.35
+			emit_num	0.1
+		particleborn_def
+			lifetime	110
+			lifetime_rf	30
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.1	0.18
+				rkey	1	1	0.35	0.6
+			color_track
+				track_num	0
+				key	0	0	70	64	58	0
+				key	1	0.2	88	82	76	120
+				key	2	0.6	120	116	110	60
+				key	3	1	150	148	145	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.002	-0.006	-0.002	0.002	-0.009	0.002
+				rkey	1	1	-0.004	-0.012	-0.004	0.004	-0.016	0.004
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	grasssmoulder2
+	effect_def
+		effect_name	"grass.smoulder.2"
+		effect_number	22
+		effect_time	-1
+		boundbox	1	0.3	1	-1	-2.5	-1
+		subeffect	0	EFF_PSYSTEM	"Smoulder_Smoke2"
+		subeffect	1	EFF_PSYSTEM	"Smoulder_Sparks"
+	psystem_def
+		psystem_name	"Smoulder_Smoke2"
+		particles_num	14
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.25
+			emit_num	0.08
+		particleborn_def
+			lifetime	110
+			lifetime_rf	30
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.1	0.18
+				rkey	1	1	0.35	0.6
+			color_track
+				track_num	0
+				key	0	0	70	64	58	0
+				key	1	0.2	88	82	76	120
+				key	2	0.6	120	116	110	60
+				key	3	1	150	148	145	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.002	-0.006	-0.002	0.002	-0.009	0.002
+				rkey	1	1	-0.004	-0.012	-0.004	0.004	-0.016	0.004
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Smoulder_Sparks"
+		particles_num	14
+		psystem_flags	PS_TRANSLATEONLY
+		self_illumination	255
+		emission_def
+			shape	EMITSHAPE_SPHERE
+			randseed	-1
+			radius	0.3
+			emit_num	0.06
+		particleborn_def
+			lifetime	40.0
+			lifetime_rf	30.0
+		texture_def
+			animspeed	0
+			texture	"fx_spark01"
+			blendmode	PS_BLENDADD
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0.0	0.03	0.06
+				key	1	1.0	0.0
+			color_track
+				track_num	0
+				key	0	0.0	255	170	70	255
+				key	1	1.0	255	80	20	0
+			velocity_track
+				track_num	0
+				rkey	0	0.0	-0.004	-0.02	-0.004	0.004	-0.01	0.004
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			texture_frame	RANDOM
+
+effect	grasssteam
+	effect_def
+		effect_name	"grass.steam"
+		effect_number	23
+		effect_time	-1
+		boundbox	1	0.3	1	-1	-2.5	-1
+		subeffect	0	EFF_PSYSTEM	"Grass_Steam"
+	psystem_def
+		psystem_name	"Grass_Steam"
+		particles_num	18
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.5
+			emit_num	0.25
+		particleborn_def
+			lifetime	70
+			lifetime_rf	20
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.25
+				rkey	1	1	0.5	0.8
+			color_track
+				track_num	0
+				key	0	0	225	230	235	0
+				key	1	0.15	232	236	240	110
+				key	2	0.6	238	241	244	50
+				key	3	1	245	246	248	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.004	-0.02	-0.004	0.004	-0.03	0.004
+				rkey	1	1	-0.006	-0.01	-0.006	0.006	-0.018	0.006
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	grassfrostmist
+	effect_def
+		effect_name	"grass.frost.mist"
+		effect_number	24
+		effect_time	-1
+		boundbox	1	0.3	1	-1	-2.5	-1
+		subeffect	0	EFF_PSYSTEM	"Grass_FrostMist"
+	psystem_def
+		psystem_name	"Grass_FrostMist"
+		particles_num	18
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	1.2
+			emit_num	0.12
+		particleborn_def
+			lifetime	150
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.3	0.5
+				rkey	1	1	0.8	1.3
+			color_track
+				track_num	0
+				key	0	0	200	215	235	0
+				key	1	0.25	205	220	240	70
+				key	2	0.7	210	225	240	40
+				key	3	1	215	228	242	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.004	-0.002	-0.004	0.004	-0.004	0.004
+				rkey	1	1	-0.003	-0.001	-0.003	0.003	-0.002	0.003
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	grassfrostsnow
+	effect_def
+		effect_name	"grass.frost.snow"
+		effect_number	25
+		effect_time	-1
+		boundbox	2.5	0.3	2.5	-2.5	-3.6	-2.5
+		subeffect	0	EFF_PSYSTEM	"Grass_FrostSnow"
+	psystem_def
+		psystem_name	"Grass_FrostSnow"
+		particles_num	128
+		psystem_flags	PS_TRANSLATEONLY
+		self_illumination	60
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	4
+			height	4
+			radius	0.6
+			emit_num	0.2
+			emitter_pos	0	-3	0
+			emission_track
+				key	0	0	0.2
+				key	1	380	0.2
+				key	2	640	0
+		particleborn_def
+			lifetime	260
+			lifetime_rf	80
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.07	0.05
+			color_track
+				track_num	0
+				key	0	0	215	225	240	0
+				key	1	0.1	215	225	240	200
+				key	2	0.85	215	225	240	200
+				key	3	1	215	225	240	0
+			velocity_track
+				track_num	0
+				mrkey	0	0	0	0.02	0	0.006	0.006	0.006
+				mrkey	1	0.33	0	0.02	0	0.006	0.006	0.006
+				mrkey	2	0.66	0	0.02	0	0.006	0.006	0.006
+				mrkey	3	1	0	0.02	0	0.006	0.006	0.006
+		texture_def
+			animspeed	0
+			texture	"fx_glow"
+			blendmode	PS_BLENDADD
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+
+effect	bodyflames
+	effect_def
+		effect_name	"body.flames"
+		effect_number	26
+		effect_time	-1
+		boundbox	0.7	0.1	0.7	-0.7	-2.4	-0.7
+		subeffect	0	EFF_PSYSTEM	"Body_Flames"
+		subeffect	1	EFF_PSYSTEM	"Body_Smoke"
+	psystem_def
+		psystem_name	"Body_Flames"
+		particles_num	64
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.55
+			height	0.55
+			radius	1.4
+			emit_num	0.45
+			emitter_pos	0	-0.85	0
+			emission_track
+				key	0	0	0.45
+				key	1	160	0.45
+				key	2	224	0
+		particleborn_def
+			lifetime	28
+			lifetime_rf	18
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.1	0.06
+				rkey	1	0.35	0.18	0.1
+				rkey	2	1	0.06	0.05
+			color_track
+				track_num	0
+				key	0	0	255	160	70	0
+				key	1	0.15	255	140	60	230
+				key	2	0.6	255	95	25	150
+				key	3	1	220	50	0	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.01	-0.003	0.006	-0.008	0.006
+				rkey	1	1	-0.003	-0.028	-0.003	0.006	-0.012	0.006
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDADD
+			texture	"fx_flame"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Body_Smoke"
+		particles_num	24
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.3
+			height	0.3
+			radius	0.3
+			emit_num	0.1
+			emitter_pos	0	-1.6	0
+			emission_track
+				key	0	0	0.1
+				key	1	200	0.1
+				key	2	256	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.08
+				rkey	1	1	0.5	0.3
+			color_track
+				track_num	0
+				key	0	0	60	55	50	0
+				key	1	0.2	70	66	62	110
+				key	2	0.6	95	92	88	60
+				key	3	1	120	118	115	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.014	-0.003	0.006	-0.006	0.006
+				rkey	1	1	-0.004	-0.008	-0.004	0.008	-0.006	0.008
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	smallflames
+	effect_def
+		effect_name	"small.flames"
+		effect_number	27
+		effect_time	-1
+		boundbox	0.7	0.1	0.7	-0.7	-0.8	-0.7
+		subeffect	0	EFF_PSYSTEM	"Small_Flames"
+		subeffect	1	EFF_PSYSTEM	"Small_Smoke"
+	psystem_def
+		psystem_name	"Small_Flames"
+		particles_num	64
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.22
+			height	0.22
+			radius	0.56
+			emit_num	0.225
+			emitter_pos	0	-0.34	0
+			emission_track
+				key	0	0	0.225
+				key	1	160	0.225
+				key	2	224	0
+		particleborn_def
+			lifetime	28
+			lifetime_rf	18
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.04	0.024
+				rkey	1	0.35	0.072	0.04
+				rkey	2	1	0.024	0.02
+			color_track
+				track_num	0
+				key	0	0	255	160	70	0
+				key	1	0.15	255	140	60	230
+				key	2	0.6	255	95	25	150
+				key	3	1	220	50	0	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.004	-0.003	0.006	-0.0032	0.006
+				rkey	1	1	-0.003	-0.0112	-0.003	0.006	-0.0048	0.006
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDADD
+			texture	"fx_flame"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Small_Smoke"
+		particles_num	24
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.12
+			height	0.12
+			radius	0.12
+			emit_num	0.06
+			emitter_pos	0	-0.64	0
+			emission_track
+				key	0	0	0.06
+				key	1	200	0.06
+				key	2	256	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.06	0.032
+				rkey	1	1	0.2	0.12
+			color_track
+				track_num	0
+				key	0	0	60	55	50	0
+				key	1	0.2	70	66	62	110
+				key	2	0.6	95	92	88	60
+				key	3	1	120	118	115	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.014	-0.003	0.006	-0.006	0.006
+				rkey	1	1	-0.004	-0.008	-0.004	0.008	-0.006	0.008
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	bodyfrost
+	effect_def
+		effect_name	"body.frost"
+		effect_number	28
+		effect_time	-1
+		boundbox	0.7	0.1	0.7	-0.7	-2.2	-0.7
+		subeffect	0	EFF_PSYSTEM	"Body_FrostVapour"
+		subeffect	1	EFF_PSYSTEM	"Body_FrostSparkle"
+	psystem_def
+		psystem_name	"Body_FrostVapour"
+		particles_num	40
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.5
+			height	0.5
+			radius	1.3
+			emit_num	0.12
+			emitter_pos	0	-0.9	0
+			emission_track
+				key	0	0	0.12
+				key	1	384	0.12
+				key	2	576	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.1
+				rkey	1	1	0.45	0.25
+			color_track
+				track_num	0
+				key	0	0	210	225	245	0
+				key	1	0.25	215	230	248	75
+				key	2	0.7	220	232	248	35
+				key	3	1	225	235	250	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	0.002	-0.003	0.006	0.004	0.006
+				rkey	1	1	-0.004	0.004	-0.004	0.008	0.004	0.008
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Body_FrostSparkle"
+		particles_num	40
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.5
+			height	0.5
+			radius	1.4
+			emit_num	0.2
+			emitter_pos	0	-0.85	0
+			emission_track
+				key	0	0	0.2
+				key	1	384	0.2
+				key	2	576	0
+		particleborn_def
+			lifetime	24
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.05	0.04
+			color_track
+				track_num	0
+				key	0	0	230	240	255	0
+				key	1	0.3	235	245	255	255
+				key	2	1	220	235	255	0
+			velocity_track
+				track_num	0
+				key	0	0	0	0.001	0
+		texture_def
+			animspeed	0
+			blendmode	PS_BLENDADD
+			texture	"fx_glow"
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+
+effect	smallfrost
+	effect_def
+		effect_name	"small.frost"
+		effect_number	29
+		effect_time	-1
+		boundbox	0.7	0.1	0.7	-0.7	-0.7	-0.7
+		subeffect	0	EFF_PSYSTEM	"Small_FrostVapour"
+		subeffect	1	EFF_PSYSTEM	"Small_FrostSparkle"
+	psystem_def
+		psystem_name	"Small_FrostVapour"
+		particles_num	40
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.2
+			height	0.2
+			radius	0.52
+			emit_num	0.06
+			emitter_pos	0	-0.36	0
+			emission_track
+				key	0	0	0.06
+				key	1	384	0.06
+				key	2	576	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.06	0.04
+				rkey	1	1	0.18	0.1
+			color_track
+				track_num	0
+				key	0	0	210	225	245	0
+				key	1	0.25	215	230	248	75
+				key	2	0.7	220	232	248	35
+				key	3	1	225	235	250	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	0.002	-0.003	0.006	0.004	0.006
+				rkey	1	1	-0.004	0.004	-0.004	0.008	0.004	0.008
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Small_FrostSparkle"
+		particles_num	40
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.2
+			height	0.2
+			radius	0.56
+			emit_num	0.1
+			emitter_pos	0	-0.34	0
+			emission_track
+				key	0	0	0.1
+				key	1	384	0.1
+				key	2	576	0
+		particleborn_def
+			lifetime	24
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.035	0.028
+			color_track
+				track_num	0
+				key	0	0	230	240	255	0
+				key	1	0.3	235	245	255	255
+				key	2	1	220	235	255	0
+			velocity_track
+				track_num	0
+				key	0	0	0	0.001	0
+		texture_def
+			animspeed	0
+			blendmode	PS_BLENDADD
+			texture	"fx_glow"
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+
+effect	grasscrackle
+	effect_def
+		effect_name	"grass.crackle"
+		effect_number	31
+		effect_time	-1
+		boundbox	0.6	0.1	0.6	-0.6	-0.4	-0.6
+		subeffect	0	EFF_PSYSTEM	"Grass_Crackle"
+	psystem_def
+		psystem_name	"Grass_Crackle"
+		particles_num	24
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.9
+			height	0.9
+			radius	0.15
+			emit_num	0.35
+			emitter_pos	0	-0.15	0
+			emission_track
+				key	0	0	0.35
+				key	1	64	0.35
+				key	2	96	0
+		particleborn_def
+			lifetime	8
+			lifetime_rf	10
+		texture_def
+			type	PS_TANIMCOORD
+			animspeed	0.3
+			texture	"fx_elcty"
+			blendmode	PS_BLENDADD
+			frame	0	0	0	0.25	0	0.25	0.25	0	0.25
+			frame	1	0.25	0	0.5	0	0.5	0.25	0.25	0.25
+			frame	2	0.5	0	0.75	0	0.75	0.25	0.5	0.25
+			frame	3	0.75	0	1	0	1	0.25	0.75	0.25
+			frame	4	0	0.25	0.25	0.25	0.25	0.5	0	0.5
+			frame	5	0.25	0.25	0.5	0.25	0.5	0.5	0.25	0.5
+			frame	6	0.5	0.25	0.75	0.25	0.75	0.5	0.5	0.5
+			frame	7	0.75	0.25	1	0.25	1	0.5	0.75	0.5
+			frame	8	0	0.5	0.25	0.5	0.25	0.75	0	0.75
+			frame	9	0.25	0.5	0.5	0.5	0.5	0.75	0.25	0.75
+			frame	10	0.5	0.5	0.75	0.5	0.75	0.75	0.5	0.75
+			frame	11	0.75	0.5	1	0.5	1	0.75	0.75	0.75
+			frame	12	0	0.75	0.25	0.75	0.25	1	0	1
+			frame	13	0.25	0.75	0.5	0.75	0.5	1	0.25	1
+			frame	14	0.5	0.75	0.75	0.75	0.75	1	0.5	1
+			frame	15	0.75	0.75	1	0.75	1	1	0.75	1
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.08	0.1
+			color_track
+				track_num	0
+				key	0	0	200	220	255	0
+				key	1	0.15	220	235	255	255
+				key	2	0.7	180	210	255	200
+				key	3	1	160	190	255	0
+			velocity_track
+				track_num	0
+				mrkey	0	0	0	0	0	0.004	0.004	0.004
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	grassdust
+	effect_def
+		effect_name	"grass.dust"
+		effect_number	32
+		effect_time	-1
+		boundbox	1	0.3	1	-1	-2.5	-1
+		subeffect	0	EFF_PSYSTEM	"Grass_Dust"
+	psystem_def
+		psystem_name	"Grass_Dust"
+		particles_num	28
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.5
+			emit_num	3
+			emission_track
+				key	0	0	3
+				key	1	10	3
+				key	2	12	0
+		particleborn_def
+			lifetime	110
+			lifetime_rf	50
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.3	0.5
+				rkey	1	1	1.4	2.2
+			color_track
+				track_num	0
+				key	0	0	120	105	85	0
+				key	1	0.08	130	115	95	210
+				key	2	0.5	145	132	112	120
+				key	3	1	160	150	135	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.02	-0.022	-0.02	0.02	-0.008	0.02
+				rkey	1	1	-0.002	0.001	-0.002	0.002	0.003	0.002
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	grassacid
+	effect_def
+		effect_name	"grass.acid.sizzle"
+		effect_number	33
+		effect_time	-1
+		boundbox	1	0.3	1	-1	-2.5	-1
+		subeffect	0	EFF_PSYSTEM	"Grass_Acid"
+	psystem_def
+		psystem_name	"Grass_Acid"
+		particles_num	36
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	0.7
+			emit_num	0.5
+		particleborn_def
+			lifetime	60
+			lifetime_rf	20
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.08	0.14
+				rkey	1	1	0.3	0.5
+			color_track
+				track_num	0
+				key	0	0	150	170	60	0
+				key	1	0.15	170	190	80	150
+				key	2	0.6	190	200	120	70
+				key	3	1	210	215	170	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.014	-0.003	0.003	-0.02	0.003
+				rkey	1	1	-0.005	-0.008	-0.005	0.005	-0.012	0.005
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	grasspoison
+	effect_def
+		effect_name	"grass.poison.mist"
+		effect_number	34
+		effect_time	-1
+		boundbox	2	0.3	2	-2	-1.5	-2
+		subeffect	0	EFF_PSYSTEM	"Grass_Poison"
+	psystem_def
+		psystem_name	"Grass_Poison"
+		particles_num	16
+		psystem_flags	PS_RANDOMTEXFRAME
+		transform_vec0	1	1	1
+		transform_vec1	0	0	0
+		transform_vec2	0	0	0
+		transform_vec3	0	0	0
+		distortion_vec	0	0	0
+		self_illumination	0
+		power	1
+		magnite_def
+			magpos	0	0	0
+			magfactor	0	0	0
+		emission_def
+			shape	EMITSHAPE_CYLINDER
+			radius	1
+			emit_num	0.08
+		particleborn_def
+			lifetime	220
+			lifetime_rf	60
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.4	0.6
+				rkey	1	1	1	1.5
+			color_track
+				track_num	0
+				key	0	0	90	70	100	0
+				key	1	0.25	105	80	115	90
+				key	2	0.6	95	115	70	60
+				key	3	1	110	120	90	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.002	-0.003	0.003	-0.004	0.003
+				rkey	1	1	-0.004	-0.001	-0.004	0.004	-0.003	0.004
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+
+effect	bodyacid
+	effect_def
+		effect_name	"body.acid"
+		effect_number	35
+		effect_time	-1
+		boundbox	0.7	0.1	0.7	-0.7	-2.2	-0.7
+		subeffect	0	EFF_PSYSTEM	"Body_AcidFumes"
+		subeffect	1	EFF_PSYSTEM	"Body_AcidDrops"
+	psystem_def
+		psystem_name	"Body_AcidFumes"
+		particles_num	40
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.5
+			height	0.5
+			radius	1.3
+			emit_num	0.2
+			emitter_pos	0	-0.9	0
+			emission_track
+				key	0	0	0.2
+				key	1	192	0.2
+				key	2	320	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.1
+				rkey	1	1	0.45	0.25
+			color_track
+				track_num	0
+				key	0	0	175	190	70	0
+				key	1	0.25	185	200	85	110
+				key	2	0.7	200	205	120	50
+				key	3	1	215	215	160	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	-0.006	-0.003	0.003	-0.01	0.003
+				rkey	1	1	-0.004	-0.004	-0.004	0.004	-0.008	0.004
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Body_AcidDrops"
+		particles_num	40
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.5
+			height	0.5
+			radius	1.4
+			emit_num	0.25
+			emitter_pos	0	-0.85	0
+			emission_track
+				key	0	0	0.25
+				key	1	192	0.25
+				key	2	320	0
+		particleborn_def
+			lifetime	24
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.05	0.04
+			color_track
+				track_num	0
+				key	0	0	220	235	120	0
+				key	1	0.3	225	240	130	200
+				key	2	1	200	220	100	0
+			velocity_track
+				track_num	0
+				key	0	0	0	0.004	0
+		texture_def
+			animspeed	0
+			blendmode	PS_BLENDADD
+			texture	"fx_glow"
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+
+effect	bodypoison
+	effect_def
+		effect_name	"body.poison"
+		effect_number	36
+		effect_time	-1
+		boundbox	0.7	0.1	0.7	-0.7	-2.2	-0.7
+		subeffect	0	EFF_PSYSTEM	"Body_PoisonVapour"
+		subeffect	1	EFF_PSYSTEM	"Body_PoisonMotes"
+	psystem_def
+		psystem_name	"Body_PoisonVapour"
+		particles_num	40
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.5
+			height	0.5
+			radius	1.3
+			emit_num	0.14
+			emitter_pos	0	-0.9	0
+			emission_track
+				key	0	0	0.14
+				key	1	512	0.14
+				key	2	640	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.1
+				rkey	1	1	0.45	0.25
+			color_track
+				track_num	0
+				key	0	0	110	60	135	0
+				key	1	0.25	125	70	150	120
+				key	2	0.7	115	85	125	55
+				key	3	1	110	125	85	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.003	0.002	-0.003	0.006	0.004	0.006
+				rkey	1	1	-0.004	0.004	-0.004	0.008	0.004	0.008
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Body_PoisonMotes"
+		particles_num	40
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	0.5
+			height	0.5
+			radius	1.4
+			emit_num	0.08
+			emitter_pos	0	-0.85	0
+			emission_track
+				key	0	0	0.08
+				key	1	512	0.08
+				key	2	640	0
+		particleborn_def
+			lifetime	24
+			lifetime_rf	24
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.05	0.04
+			color_track
+				track_num	0
+				key	0	0	170	90	210	0
+				key	1	0.3	180	100	220	150
+				key	2	1	150	80	190	0
+			velocity_track
+				track_num	0
+				key	0	0	0	0.001	0
+		texture_def
+			animspeed	0
+			blendmode	PS_BLENDADD
+			texture	"fx_glow"
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+
+effect	healbloom
+	effect_def
+		effect_name	"grass.heal"
+		effect_number	37
+		effect_time	-1
+		boundbox	1.5	0.1	1.5	-1.5	-2	-1.5
+		subeffect	0	EFF_PSYSTEM	"Heal_Glow"
+		subeffect	1	EFF_PSYSTEM	"Heal_Motes"
+	psystem_def
+		psystem_name	"Heal_Glow"
+		particles_num	40
+		psystem_flags	PS_RANDOMTEXFRAME
+		self_illumination	0
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	1.2
+			height	1.2
+			radius	1.3
+			emit_num	0.06
+			emitter_pos	0	-0.25	0
+			emission_track
+				key	0	0	0.06
+				key	1	192	0.06
+				key	2	256	0
+		particleborn_def
+			lifetime	90
+			lifetime_rf	40
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.15	0.1
+				rkey	1	1	0.45	0.25
+			color_track
+				track_num	0
+				key	0	0	190	240	170	0
+				key	1	0.25	200	245	180	45
+				key	2	0.7	210	250	190	20
+				key	3	1	220	250	200	0
+			velocity_track
+				track_num	0
+				rkey	0	0	-0.002	-0.004	-0.002	0.002	-0.002	0.002
+				rkey	1	1	-0.003	-0.003	-0.003	0.003	-0.001	0.003
+		texture_def
+			type	PS_TANIMCOORD
+			blendmode	PS_BLENDALPHA
+			texture	"fx_smokanm"
+			frame	0	0	0	0.5	0	0.5	0.5	0	0.5
+			frame	1	0.5	0	1	0	1	0.5	0.5	0.5
+			frame	2	0	0.5	0.5	0.5	0.5	1	0	1
+			frame	3	0.5	0.5	1	0.5	1	1	0.5	1
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
+			child_ps	-1
+			texture_frame	RANDOM
+	psystem_def
+		psystem_name	"Heal_Motes"
+		particles_num	40
+		self_illumination	255
+		transform_vec0	1	1	1
+		emission_def
+			shape	EMITSHAPE_BOX
+			width	1.2
+			height	1.2
+			radius	1.4
+			emit_num	0.35
+			emitter_pos	0	-0.15	0
+			emission_track
+				key	0	0	0.35
+				key	1	192	0.35
+				key	2	256	0
+		particleborn_def
+			lifetime	60
+			lifetime_rf	30
+		particletracks_def
+			size_track
+				track_num	0
+				rkey	0	0	0.05	0.04
+			color_track
+				track_num	0
+				key	0	0	200	255	140	0
+				key	1	0.3	230	255	150	255
+				key	2	1	180	240	120	0
+			velocity_track
+				track_num	0
+				key	0	0	0	-0.004	0
+		texture_def
+			animspeed	0
+			blendmode	PS_BLENDADD
+			texture	"fx_glow"
+		particles_def
+			select	all
+			size_track	0
+			color_track	0
+			velocity_track	0
