@@ -2216,6 +2216,7 @@ ar_amulet	-1	-1	207	ether
 ar_amulet	-1	-1	208	radiance
 ar_amulet	-1	-1	209	values
 ar_amulet	-1	-1	210	damage
+ar_amulet	-1	-1	211	for enchanting
 ar_amulet	401	412	1	The glass Amulet
 ar_amulet	401	412	3	The glass amulet
 ar_amulet	4001	4023	1	The glass Amulet
@@ -2335,6 +2336,7 @@ ar_armor2	-1	-1	220	meditations
 ar_armor2	-1	-1	221	pranas
 ar_armor2	-1	-1	222	ether
 ar_armor2	-1	-1	223	The dragon
+ar_armor2	-1	-1	224	for enchanting
 ar_armor2	4251	4251	1	The "old" green robe
 ar_armor2	4251	4251	3	The "old" green robe
 ar_armor2	4253	4253	1	The "old" green robe
@@ -2681,6 +2683,7 @@ ar_armor	-1	-1	221	Dexterity
 ar_armor	-1	-1	222	greatness
 ar_armor	-1	-1	223	concentrations
 ar_armor	-1	-1	224	integrity
+ar_armor	-1	-1	225	for enchanting
 ar_armor	301	301	1	Jacket
 ar_armor	301	301	3	A jacket
 ar_armor	302	302	1	Leather armor
@@ -2847,6 +2850,7 @@ ar_belt	-1	-1	204	meditations
 ar_belt	-1	-1	205	accuracy
 ar_belt	-1	-1	206	ether
 ar_belt	-1	-1	207	values
+ar_belt	-1	-1	208	for enchanting
 ar_belt	349	349	1	Sash
 ar_belt	349	349	3	sash
 ar_belt	350	350	1	Leather belt
@@ -3000,6 +3004,7 @@ ar_bracelet	-1	-1	207	ether
 ar_bracelet	-1	-1	208	radiance
 ar_bracelet	-1	-1	209	values
 ar_bracelet	-1	-1	210	damage
+ar_bracelet	-1	-1	211	for enchanting
 ar_bracelet	413	424	1	Bronze protective bracelet
 ar_bracelet	413	424	3	bronze protective bracelet
 ar_bracelet	4024	4046	1	Bronze protective bracelet
@@ -3062,6 +3067,7 @@ ar_gloves	-1	-1	204	meditations
 ar_gloves	-1	-1	205	accuracy
 ar_gloves	-1	-1	206	ether
 ar_gloves	-1	-1	207	values
+ar_gloves	-1	-1	208	for enchanting
 ar_gloves	325	325	1	Gloves
 ar_gloves	325	325	3	gloves
 ar_gloves	326	326	1	leather gloves
@@ -3190,6 +3196,7 @@ ar_helm	-1	-1	204	meditations
 ar_helm	-1	-1	205	accuracy
 ar_helm	-1	-1	206	ether
 ar_helm	-1	-1	207	values
+ar_helm	-1	-1	208	for enchanting
 ar_helm	262	273	1	New Year's Hat
 ar_helm	262	273	3	the hood
 ar_helm	337	337	1	Header
@@ -3306,6 +3313,7 @@ ar_pants	-1	-1	204	meditations
 ar_pants	-1	-1	205	accuracy
 ar_pants	-1	-1	206	ether
 ar_pants	-1	-1	207	values
+ar_pants	-1	-1	208	for enchanting
 ar_pants	373	373	1	Pants
 ar_pants	373	373	3	pants
 ar_pants	374	374	1	Leather pants
@@ -3542,6 +3550,7 @@ ar_shield	-1	-1	223	concentrations
 ar_shield	-1	-1	224	integrity
 ar_shield	-1	-1	225	elements
 ar_shield	-1	-1	226	elements
+ar_shield	-1	-1	227	for enchanting
 ar_shield	313	313	1	Wooden shield
 ar_shield	313	313	3	wooden shield
 ar_shield	314	316	1	The big shield
@@ -3678,6 +3687,7 @@ ar_shoes2	-1	-1	204	meditations
 ar_shoes2	-1	-1	205	accuracy
 ar_shoes2	-1	-1	206	ether
 ar_shoes2	-1	-1	207	values
+ar_shoes2	-1	-1	208	for enchanting
 ar_shoes2u	-1	-1	1	Boots
 ar_shoes2u	-1	-1	3	boots
 ar_shoes2u	-1	-1	100	In battle, it protects against the weapons of opponents.
@@ -3689,6 +3699,7 @@ ar_shoes2u	-1	-1	204	meditations
 ar_shoes2u	-1	-1	205	accuracy
 ar_shoes2u	-1	-1	206	ether
 ar_shoes2u	-1	-1	207	values
+ar_shoes2u	-1	-1	208	for enchanting
 ar_shoes	-1	-1	1	Boots
 ar_shoes	-1	-1	3	boots
 ar_shoes	-1	-1	100	In battle, it protects against the weapons of opponents.
@@ -3700,6 +3711,7 @@ ar_shoes	-1	-1	204	meditations
 ar_shoes	-1	-1	205	accuracy
 ar_shoes	-1	-1	206	ether
 ar_shoes	-1	-1	207	values
+ar_shoes	-1	-1	208	for enchanting
 ar_shoes	361	361	1	Boots
 ar_shoes	361	361	3	boots
 ar_shoes	362	362	1	Leather shoes
@@ -8147,6 +8159,7 @@ wp_arbalest1	-1	-1	215	ether
 wp_arbalest1	-1	-1	216	radiance
 wp_arbalest1	-1	-1	217	diseases
 wp_arbalest1	-1	-1	218	values
+wp_arbalest1	-1	-1	219	for enchanting
 wp_arbalest1	201	201	1	Hand Crossbow
 wp_arbalest1	201	201	3	hand crossbow
 wp_arbalest1	202	202	1	Copper Crossbow
@@ -8354,6 +8367,7 @@ wp_axe1	-1	-1	216	weaknesses
 wp_axe1	-1	-1	217	penetrations
 wp_axe1	-1	-1	218	prohibition
 wp_axe1	-1	-1	219	values
+wp_axe1	-1	-1	220	for enchanting
 wp_axe1	101	101	1	The axe
 wp_axe1	101	101	3	The axe
 wp_axe1	102	102	1	The big axe
@@ -8584,6 +8598,7 @@ wp_axe_boar	-1	-1	216	weaknesses
 wp_axe_boar	-1	-1	217	penetrations
 wp_axe_boar	-1	-1	218	prohibition
 wp_axe_boar	-1	-1	219	values
+wp_axe_boar	-1	-1	220	for enchanting
 wp_axe_boar	7413	7413	1	The Shepherd's Staff
 wp_axe_boar	7413	7413	3	The Shepherd's Staff
 wp_sword1	-1	-1	1	The Sword
@@ -8609,6 +8624,7 @@ wp_sword1	-1	-1	216	weaknesses
 wp_sword1	-1	-1	217	penetrations
 wp_sword1	-1	-1	218	prohibition
 wp_sword1	-1	-1	219	values
+wp_sword1	-1	-1	220	for enchanting
 wp_sword1	1	1	1	A curved sword
 wp_sword1	1	1	3	a curved sword
 wp_sword1	2	2	1	The Saber
@@ -8868,6 +8884,7 @@ wp_sword1st	-1	-1	216	weaknesses
 wp_sword1st	-1	-1	217	penetrations
 wp_sword1st	-1	-1	218	prohibition
 wp_sword1st	-1	-1	219	values
+wp_sword1st	-1	-1	220	for enchanting
 wp_sword1st	1	1	1	A curved sword
 wp_sword1st	1	1	3	a curved sword
 wp_sword1st	2	2	1	The Saber

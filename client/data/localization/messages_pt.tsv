@@ -2216,6 +2216,7 @@ ar_amulet	-1	-1	207	Ether
 ar_amulet	-1	-1	208	the shining
 ar_amulet	-1	-1	209	valores
 ar_amulet	-1	-1	210	dano
+ar_amulet	-1	-1	211	para encantar
 ar_amulet	401	412	1	Amuleto de vidro
 ar_amulet	401	412	3	amuleto de vidro
 ar_amulet	4001	4023	1	Amuleto de vidro
@@ -2335,6 +2336,7 @@ ar_armor2	-1	-1	220	meditação
 ar_armor2	-1	-1	221	Prana
 ar_armor2	-1	-1	222	Ether
 ar_armor2	-1	-1	223	dragão
+ar_armor2	-1	-1	224	para encantar
 ar_armor2	4251	4251	1	O velho Robe verde
 ar_armor2	4251	4251	3	O velho vestido verde
 ar_armor2	4253	4253	1	O velho Robe verde
@@ -2681,6 +2683,7 @@ ar_armor	-1	-1	221	destreza
 ar_armor	-1	-1	222	grandeza
 ar_armor	-1	-1	223	concentrações
 ar_armor	-1	-1	224	integridade
+ar_armor	-1	-1	225	para encantar
 ar_armor	301	301	1	Jaqueta
 ar_armor	301	301	3	jaqueta
 ar_armor	302	302	1	Armadura de couro
@@ -2847,6 +2850,7 @@ ar_belt	-1	-1	204	meditação
 ar_belt	-1	-1	205	precisão
 ar_belt	-1	-1	206	Ether
 ar_belt	-1	-1	207	valores
+ar_belt	-1	-1	208	para encantar
 ar_belt	349	349	1	Cinto
 ar_belt	349	349	3	cinto
 ar_belt	350	350	1	Cinto de couro
@@ -3000,6 +3004,7 @@ ar_bracelet	-1	-1	207	Ether
 ar_bracelet	-1	-1	208	the shining
 ar_bracelet	-1	-1	209	valores
 ar_bracelet	-1	-1	210	dano
+ar_bracelet	-1	-1	211	para encantar
 ar_bracelet	413	424	1	Pulseira de segurança de Bronze
 ar_bracelet	413	424	3	pulseira de segurança de Bronze
 ar_bracelet	4024	4046	1	Pulseira de segurança de Bronze
@@ -3062,6 +3067,7 @@ ar_gloves	-1	-1	204	meditação
 ar_gloves	-1	-1	205	precisão
 ar_gloves	-1	-1	206	Ether
 ar_gloves	-1	-1	207	valores
+ar_gloves	-1	-1	208	para encantar
 ar_gloves	325	325	1	Luvas
 ar_gloves	325	325	3	Luvas
 ar_gloves	326	326	1	luvas de couro
@@ -3190,6 +3196,7 @@ ar_helm	-1	-1	204	meditação
 ar_helm	-1	-1	205	precisão
 ar_helm	-1	-1	206	Ether
 ar_helm	-1	-1	207	valores
+ar_helm	-1	-1	208	para encantar
 ar_helm	262	273	1	Chapéu De Ano Novo
 ar_helm	262	273	3	colcha
 ar_helm	337	337	1	Chapéu
@@ -3306,6 +3313,7 @@ ar_pants	-1	-1	204	meditação
 ar_pants	-1	-1	205	precisão
 ar_pants	-1	-1	206	Ether
 ar_pants	-1	-1	207	valores
+ar_pants	-1	-1	208	para encantar
 ar_pants	373	373	1	Calças
 ar_pants	373	373	3	calças
 ar_pants	374	374	1	Calças de couro
@@ -3542,6 +3550,7 @@ ar_shield	-1	-1	223	concentrações
 ar_shield	-1	-1	224	integridade
 ar_shield	-1	-1	225	Elements
 ar_shield	-1	-1	226	Elements
+ar_shield	-1	-1	227	para encantar
 ar_shield	313	313	1	Escudo de madeira
 ar_shield	313	313	3	Escudo de madeira
 ar_shield	314	316	1	Grande Escudo
@@ -3678,6 +3687,7 @@ ar_shoes2	-1	-1	204	meditação
 ar_shoes2	-1	-1	205	precisão
 ar_shoes2	-1	-1	206	Ether
 ar_shoes2	-1	-1	207	valores
+ar_shoes2	-1	-1	208	para encantar
 ar_shoes2u	-1	-1	1	Botas
 ar_shoes2u	-1	-1	3	Botas
 ar_shoes2u	-1	-1	100	Na batalha protege contra as armas dos inimigos.
@@ -3689,6 +3699,7 @@ ar_shoes2u	-1	-1	204	meditação
 ar_shoes2u	-1	-1	205	precisão
 ar_shoes2u	-1	-1	206	Ether
 ar_shoes2u	-1	-1	207	valores
+ar_shoes2u	-1	-1	208	para encantar
 ar_shoes	-1	-1	1	Sapatos
 ar_shoes	-1	-1	3	sapatos
 ar_shoes	-1	-1	100	Na batalha protege contra as armas dos inimigos.
@@ -3700,6 +3711,7 @@ ar_shoes	-1	-1	204	meditação
 ar_shoes	-1	-1	205	precisão
 ar_shoes	-1	-1	206	Ether
 ar_shoes	-1	-1	207	valores
+ar_shoes	-1	-1	208	para encantar
 ar_shoes	361	361	1	Botas
 ar_shoes	361	361	3	Botas
 ar_shoes	362	362	1	Sapatos de couro
@@ -8152,6 +8164,7 @@ wp_arbalest1	-1	-1	215	Ether
 wp_arbalest1	-1	-1	216	the shining
 wp_arbalest1	-1	-1	217	doenças
 wp_arbalest1	-1	-1	218	valores
+wp_arbalest1	-1	-1	219	para encantar
 wp_arbalest1	201	201	1	Besta de mão
 wp_arbalest1	201	201	3	besta de mão
 wp_arbalest1	202	202	1	Besta de cobre
@@ -8359,6 +8372,7 @@ wp_axe1	-1	-1	216	fraquezas
 wp_axe1	-1	-1	217	Penetração
 wp_axe1	-1	-1	218	proibição
 wp_axe1	-1	-1	219	valores
+wp_axe1	-1	-1	220	para encantar
 wp_axe1	101	101	1	Machado
 wp_axe1	101	101	3	Machado
 wp_axe1	102	102	1	Grande machado
@@ -8589,6 +8603,7 @@ wp_axe_boar	-1	-1	216	fraquezas
 wp_axe_boar	-1	-1	217	Penetração
 wp_axe_boar	-1	-1	218	proibição
 wp_axe_boar	-1	-1	219	valores
+wp_axe_boar	-1	-1	220	para encantar
 wp_axe_boar	7413	7413	1	Cajado Do Pastor
 wp_axe_boar	7413	7413	3	cajado do Pastor
 wp_sword1	-1	-1	1	Espada
@@ -8614,6 +8629,7 @@ wp_sword1	-1	-1	216	fraquezas
 wp_sword1	-1	-1	217	Penetração
 wp_sword1	-1	-1	218	proibição
 wp_sword1	-1	-1	219	valores
+wp_sword1	-1	-1	220	para encantar
 wp_sword1	1	1	1	Espada curva
 wp_sword1	1	1	3	espada curva
 wp_sword1	2	2	1	Sabre
@@ -8873,6 +8889,7 @@ wp_sword1st	-1	-1	216	fraquezas
 wp_sword1st	-1	-1	217	Penetração
 wp_sword1st	-1	-1	218	proibição
 wp_sword1st	-1	-1	219	valores
+wp_sword1st	-1	-1	220	para encantar
 wp_sword1st	1	1	1	Espada curva
 wp_sword1st	1	1	3	espada curva
 wp_sword1st	2	2	1	Sabre

@@ -2216,6 +2216,7 @@ ar_amulet	-1	-1	207	äther
 ar_amulet	-1	-1	208	ausstrahlung
 ar_amulet	-1	-1	209	werte
 ar_amulet	-1	-1	210	schaden
+ar_amulet	-1	-1	211	zum Verzaubern
 ar_amulet	401	412	1	Glas-Amulett
 ar_amulet	401	412	3	glas-Amulett
 ar_amulet	4001	4023	1	Glas-Amulett
@@ -2335,6 +2336,7 @@ ar_armor2	-1	-1	220	meditation
 ar_armor2	-1	-1	221	prana
 ar_armor2	-1	-1	222	äther
 ar_armor2	-1	-1	223	drachen
+ar_armor2	-1	-1	224	zum Verzaubern
 ar_armor2	4251	4251	1	"Alte" grüne Robe
 ar_armor2	4251	4251	3	"Alte" grüne Robe
 ar_armor2	4253	4253	1	"Alte" grüne Robe
@@ -2681,6 +2683,7 @@ ar_armor	-1	-1	221	geschicklichkeit
 ar_armor	-1	-1	222	größe
 ar_armor	-1	-1	223	konzentration
 ar_armor	-1	-1	224	ganzheitlichkeit
+ar_armor	-1	-1	225	zum Verzaubern
 ar_armor	301	301	1	Jacke
 ar_armor	301	301	3	jacke
 ar_armor	302	302	1	Lederrüstung
@@ -2847,6 +2850,7 @@ ar_belt	-1	-1	204	meditation
 ar_belt	-1	-1	205	genauigkeit
 ar_belt	-1	-1	206	äther
 ar_belt	-1	-1	207	Werte
+ar_belt	-1	-1	208	zum Verzaubern
 ar_belt	349	349	1	Schärpe
 ar_belt	349	349	3	schärpe
 ar_belt	350	350	1	Ledergürtel
@@ -3000,6 +3004,7 @@ ar_bracelet	-1	-1	207	äther
 ar_bracelet	-1	-1	208	ausstrahlung
 ar_bracelet	-1	-1	209	werte
 ar_bracelet	-1	-1	210	schaden
+ar_bracelet	-1	-1	211	zum Verzaubern
 ar_bracelet	413	424	1	Sicherheitsarmband aus Bronze
 ar_bracelet	413	424	3	sicherheitsarmband aus Bronze
 ar_bracelet	4024	4046	1	Sicherheitsarmband aus Bronze
@@ -3062,6 +3067,7 @@ ar_gloves	-1	-1	204	meditation
 ar_gloves	-1	-1	205	genauigkeit
 ar_gloves	-1	-1	206	äther
 ar_gloves	-1	-1	207	werte
+ar_gloves	-1	-1	208	zum Verzaubern
 ar_gloves	325	325	1	Handschuhe
 ar_gloves	325	325	3	handschuhe
 ar_gloves	326	326	1	lederhandschuhe
@@ -3190,6 +3196,7 @@ ar_helm	-1	-1	204	meditation
 ar_helm	-1	-1	205	genauigkeit
 ar_helm	-1	-1	206	äther
 ar_helm	-1	-1	207	werte
+ar_helm	-1	-1	208	zum Verzaubern
 ar_helm	262	273	1	Weihnachtsmütze
 ar_helm	262	273	3	kappe
 ar_helm	337	337	1	Mütze
@@ -3306,6 +3313,7 @@ ar_pants	-1	-1	204	meditation
 ar_pants	-1	-1	205	genauigkeit
 ar_pants	-1	-1	206	äther
 ar_pants	-1	-1	207	werte
+ar_pants	-1	-1	208	zum Verzaubern
 ar_pants	373	373	1	Hose
 ar_pants	373	373	3	hose
 ar_pants	374	374	1	Lederhose
@@ -3542,6 +3550,7 @@ ar_shield	-1	-1	223	konzentration
 ar_shield	-1	-1	224	ganzheitlichkeit
 ar_shield	-1	-1	225	elemente
 ar_shield	-1	-1	226	elemente
+ar_shield	-1	-1	227	zum Verzaubern
 ar_shield	313	313	1	Holzschild
 ar_shield	313	313	3	holzschild
 ar_shield	314	316	1	Großes Schild
@@ -3678,6 +3687,7 @@ ar_shoes2	-1	-1	204	meditation
 ar_shoes2	-1	-1	205	genauigkeit
 ar_shoes2	-1	-1	206	äther
 ar_shoes2	-1	-1	207	werte
+ar_shoes2	-1	-1	208	zum Verzaubern
 ar_shoes2u	-1	-1	1	Stiefel
 ar_shoes2u	-1	-1	3	stiefel
 ar_shoes2u	-1	-1	100	Schützt im Kampf vor den Waffen der Gegner.
@@ -3689,6 +3699,7 @@ ar_shoes2u	-1	-1	204	meditation
 ar_shoes2u	-1	-1	205	genauigkeit
 ar_shoes2u	-1	-1	206	äther
 ar_shoes2u	-1	-1	207	werte
+ar_shoes2u	-1	-1	208	zum Verzaubern
 ar_shoes	-1	-1	1	Schuhe
 ar_shoes	-1	-1	3	schuhe
 ar_shoes	-1	-1	100	Schützt im Kampf vor den Waffen der Gegner.
@@ -3700,6 +3711,7 @@ ar_shoes	-1	-1	204	meditation
 ar_shoes	-1	-1	205	genauigkeit
 ar_shoes	-1	-1	206	äther
 ar_shoes	-1	-1	207	Werte
+ar_shoes	-1	-1	208	zum Verzaubern
 ar_shoes	361	361	1	Stiefel
 ar_shoes	361	361	3	stiefel
 ar_shoes	362	362	1	Lederschuhe
@@ -8143,6 +8155,7 @@ wp_arbalest1	-1	-1	215	äther
 wp_arbalest1	-1	-1	216	ausstrahlung
 wp_arbalest1	-1	-1	217	krankheiten
 wp_arbalest1	-1	-1	218	werte
+wp_arbalest1	-1	-1	219	zum Verzaubern
 wp_arbalest1	201	201	1	Hand-Armbrust
 wp_arbalest1	201	201	3	hand-Armbrust
 wp_arbalest1	202	202	1	Kupfer Armbrust
@@ -8350,6 +8363,7 @@ wp_axe1	-1	-1	216	schwächen
 wp_axe1	-1	-1	217	penetration
 wp_axe1	-1	-1	218	verbot
 wp_axe1	-1	-1	219	werte
+wp_axe1	-1	-1	220	zum Verzaubern
 wp_axe1	101	101	1	Axt
 wp_axe1	101	101	3	axt
 wp_axe1	102	102	1	Große Axt
@@ -8580,6 +8594,7 @@ wp_axe_boar	-1	-1	216	schwächen
 wp_axe_boar	-1	-1	217	penetration
 wp_axe_boar	-1	-1	218	verbot
 wp_axe_boar	-1	-1	219	werte
+wp_axe_boar	-1	-1	220	zum Verzaubern
 wp_axe_boar	7413	7413	1	Stab des Hirten
 wp_axe_boar	7413	7413	3	stab des Hirten
 wp_sword1	-1	-1	1	Schwert
@@ -8605,6 +8620,7 @@ wp_sword1	-1	-1	216	schwächen
 wp_sword1	-1	-1	217	penetration
 wp_sword1	-1	-1	218	verbot
 wp_sword1	-1	-1	219	werte
+wp_sword1	-1	-1	220	zum Verzaubern
 wp_sword1	1	1	1	Krumm Schwert
 wp_sword1	1	1	3	krumm Schwert
 wp_sword1	2	2	1	Säbel
@@ -8864,6 +8880,7 @@ wp_sword1st	-1	-1	216	schwächen
 wp_sword1st	-1	-1	217	penetration
 wp_sword1st	-1	-1	218	verbot
 wp_sword1st	-1	-1	219	werte
+wp_sword1st	-1	-1	220	zum Verzaubern
 wp_sword1st	1	1	1	Krumm Schwert
 wp_sword1st	1	1	3	krumm Schwert
 wp_sword1st	2	2	1	Säbel

@@ -2216,6 +2216,7 @@ ar_amulet	-1	-1	207	etere
 ar_amulet	-1	-1	208	splendore
 ar_amulet	-1	-1	209	valori
 ar_amulet	-1	-1	210	danni
+ar_amulet	-1	-1	211	da incantare
 ar_amulet	401	412	1	Amuleto di vetro
 ar_amulet	401	412	3	amuleto di vetro
 ar_amulet	4001	4023	1	Amuleto di vetro
@@ -2335,6 +2336,7 @@ ar_armor2	-1	-1	220	meditazione
 ar_armor2	-1	-1	221	Prana
 ar_armor2	-1	-1	222	etere
 ar_armor2	-1	-1	223	Drago
+ar_armor2	-1	-1	224	da incantare
 ar_armor2	4251	4251	1	La" vecchia " Rob verde
 ar_armor2	4251	4251	3	Il" vecchio " Rob verde
 ar_armor2	4253	4253	1	La" vecchia " Rob verde
@@ -2681,6 +2683,7 @@ ar_armor	-1	-1	221	agilità
 ar_armor	-1	-1	222	grandezza
 ar_armor	-1	-1	223	concentrazioni
 ar_armor	-1	-1	224	integrità
+ar_armor	-1	-1	225	da incantare
 ar_armor	301	301	1	Giacca
 ar_armor	301	301	3	giacca
 ar_armor	302	302	1	Armatura di cuoio
@@ -2847,6 +2850,7 @@ ar_belt	-1	-1	204	meditazione
 ar_belt	-1	-1	205	precisione
 ar_belt	-1	-1	206	etere
 ar_belt	-1	-1	207	valori
+ar_belt	-1	-1	208	da incantare
 ar_belt	349	349	1	Sash
 ar_belt	349	349	3	sash
 ar_belt	350	350	1	Cintura in pelle
@@ -3000,6 +3004,7 @@ ar_bracelet	-1	-1	207	etere
 ar_bracelet	-1	-1	208	splendore
 ar_bracelet	-1	-1	209	valori
 ar_bracelet	-1	-1	210	danni
+ar_bracelet	-1	-1	211	da incantare
 ar_bracelet	413	424	1	Bracciale protettivo in bronzo
 ar_bracelet	413	424	3	bracciale protettivo in bronzo
 ar_bracelet	4024	4046	1	Bracciale protettivo in bronzo
@@ -3062,6 +3067,7 @@ ar_gloves	-1	-1	204	meditazione
 ar_gloves	-1	-1	205	precisione
 ar_gloves	-1	-1	206	etere
 ar_gloves	-1	-1	207	valori
+ar_gloves	-1	-1	208	da incantare
 ar_gloves	325	325	1	Guanti
 ar_gloves	325	325	3	guanti
 ar_gloves	326	326	1	guanti in pelle
@@ -3190,6 +3196,7 @@ ar_helm	-1	-1	204	meditazione
 ar_helm	-1	-1	205	precisione
 ar_helm	-1	-1	206	etere
 ar_helm	-1	-1	207	valori
+ar_helm	-1	-1	208	da incantare
 ar_helm	262	273	1	Cappello Di Natale
 ar_helm	262	273	3	coprimozzo
 ar_helm	337	337	1	Cappello
@@ -3306,6 +3313,7 @@ ar_pants	-1	-1	204	meditazione
 ar_pants	-1	-1	205	precisione
 ar_pants	-1	-1	206	etere
 ar_pants	-1	-1	207	valori
+ar_pants	-1	-1	208	da incantare
 ar_pants	373	373	1	Pantaloni
 ar_pants	373	373	3	pantaloni
 ar_pants	374	374	1	Pantaloni di pelle
@@ -3542,6 +3550,7 @@ ar_shield	-1	-1	223	concentrazioni
 ar_shield	-1	-1	224	integrità
 ar_shield	-1	-1	225	elementi
 ar_shield	-1	-1	226	elementi
+ar_shield	-1	-1	227	da incantare
 ar_shield	313	313	1	Scudo di legno
 ar_shield	313	313	3	scudo di legno
 ar_shield	314	316	1	Grande scudo
@@ -3678,6 +3687,7 @@ ar_shoes2	-1	-1	204	meditazione
 ar_shoes2	-1	-1	205	precisione
 ar_shoes2	-1	-1	206	etere
 ar_shoes2	-1	-1	207	valori
+ar_shoes2	-1	-1	208	da incantare
 ar_shoes2u	-1	-1	1	Stivali
 ar_shoes2u	-1	-1	3	stivali
 ar_shoes2u	-1	-1	100	In battaglia protegge dalle armi degli avversari.
@@ -3689,6 +3699,7 @@ ar_shoes2u	-1	-1	204	meditazione
 ar_shoes2u	-1	-1	205	precisione
 ar_shoes2u	-1	-1	206	etere
 ar_shoes2u	-1	-1	207	valori
+ar_shoes2u	-1	-1	208	da incantare
 ar_shoes	-1	-1	1	Stivali
 ar_shoes	-1	-1	3	stivali
 ar_shoes	-1	-1	100	In battaglia protegge dalle armi degli avversari.
@@ -3700,6 +3711,7 @@ ar_shoes	-1	-1	204	meditazione
 ar_shoes	-1	-1	205	precisione
 ar_shoes	-1	-1	206	etere
 ar_shoes	-1	-1	207	valori
+ar_shoes	-1	-1	208	da incantare
 ar_shoes	361	361	1	Stivali
 ar_shoes	361	361	3	stivali
 ar_shoes	362	362	1	Stivali di pelle
@@ -8140,6 +8152,7 @@ wp_arbalest1	-1	-1	215	etere
 wp_arbalest1	-1	-1	216	splendore
 wp_arbalest1	-1	-1	217	malattie
 wp_arbalest1	-1	-1	218	valori
+wp_arbalest1	-1	-1	219	da incantare
 wp_arbalest1	201	201	1	Balestra a mano
 wp_arbalest1	201	201	3	balestra a mano
 wp_arbalest1	202	202	1	Balestra di rame
@@ -8347,6 +8360,7 @@ wp_axe1	-1	-1	216	debolezze
 wp_axe1	-1	-1	217	penetrazione
 wp_axe1	-1	-1	218	divieto
 wp_axe1	-1	-1	219	valori
+wp_axe1	-1	-1	220	da incantare
 wp_axe1	101	101	1	Ascia
 wp_axe1	101	101	3	ascia
 wp_axe1	102	102	1	Grande ascia
@@ -8577,6 +8591,7 @@ wp_axe_boar	-1	-1	216	debolezze
 wp_axe_boar	-1	-1	217	penetrazione
 wp_axe_boar	-1	-1	218	divieto
 wp_axe_boar	-1	-1	219	valori
+wp_axe_boar	-1	-1	220	da incantare
 wp_axe_boar	7413	7413	1	Bastone Del Pastore
 wp_axe_boar	7413	7413	3	bastone del pastore
 wp_sword1	-1	-1	1	Spada
@@ -8602,6 +8617,7 @@ wp_sword1	-1	-1	216	debolezze
 wp_sword1	-1	-1	217	penetrazione
 wp_sword1	-1	-1	218	divieto
 wp_sword1	-1	-1	219	valori
+wp_sword1	-1	-1	220	da incantare
 wp_sword1	1	1	1	Spada curva
 wp_sword1	1	1	3	spada curva
 wp_sword1	2	2	1	Sciabola
@@ -8861,6 +8877,7 @@ wp_sword1st	-1	-1	216	debolezze
 wp_sword1st	-1	-1	217	penetrazione
 wp_sword1st	-1	-1	218	divieto
 wp_sword1st	-1	-1	219	valori
+wp_sword1st	-1	-1	220	da incantare
 wp_sword1st	1	1	1	Spada curva
 wp_sword1st	1	1	3	spada curva
 wp_sword1st	2	2	1	Sciabola
