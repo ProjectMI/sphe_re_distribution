@@ -4345,6 +4345,7 @@ fd_fish	-1	-1	6	frais
 fd_fish	-1	-1	7	pourri
 fd_fish	-1	-1	10	Le poisson cru ne peut pas être mangé.
 fd_jerky	-1	-1	1	Viande séchée
+fd_jerky	-1	-1	2	viande séchée
 fd_jerky	-1	-1	3	viande séchée
 fd_jerky	-1	-1	5	frais
 fd_jerky	-1	-1	6	avec dushka

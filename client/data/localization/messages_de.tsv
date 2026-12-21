@@ -4348,6 +4348,7 @@ fd_fish	-1	-1	6	frisch
 fd_fish	-1	-1	7	faul
 fd_fish	-1	-1	10	Roher Fisch kann nicht gegessen werden.
 fd_jerky	-1	-1	1	Getrocknetes Fleisch
+fd_jerky	-1	-1	2	getrocknetes Fleisch
 fd_jerky	-1	-1	3	getrocknetes Fleisch
 fd_jerky	-1	-1	5	frisch
 fd_jerky	-1	-1	6	mit ducky

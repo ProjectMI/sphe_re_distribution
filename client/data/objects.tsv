@@ -812,7 +812,7 @@ id	variant_group	script	primary	primary_zone	secondary	secondary_zone	merge_mode
 1272		monster	npc80		npc80		540	15	1	20	78	115	25	33						115	-9	-34						-8	-8				-3	-3					50000		17	5		510	1		65	156	101	563		mmkt						
 1273		monster	npc80		npc80		540	15	1	40	90	115	25	33						120	-22	-27						-8	-8				-3	-3					50000		25	5		510	1		65	156	101	563		mmkt						
 1280		monsterc	c_cris1d		c_cris1d				1		59	200	40	40																									50000	48	50	5		1020	101		800					msrm						
-1281		cs_guard	c_cris1d		c_cris1d				1		59	200	40	40																									50000	48	50	5		1020	101		800					msrm						
+1281		cs_guard	c_cris1r		c_cris1r				1		59	200	40	40																									50000	48	50	5		1020	101		800					msrm						
 1290		monster	npc68		npc68		570	25	1	55	90	140	40	44						140	-38																		60000		3	4						156										
 1291		monster	npc68a		npc68		600	25	1	60	100	160	41	46						150	-42																		60000		3	4						156										
 1292		monster	npc68b		npc68		620	25	1	80	249	180	44	49						155		-44																	60000		3	4		1010	130		50	160	101			mmsd						
