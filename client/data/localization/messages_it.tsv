@@ -4382,6 +4382,13 @@ flag	6856	6861	1	Bandiera dei difensori
 flag	6856	6861	3	bandiera dei difensori
 flag	6862	6867	1	Stendardo degli elementi
 flag	6862	6867	3	stendardo degli elementi
+formula	-1	-1	1	Formula
+formula	-1	-1	2	formule
+formula	-1	-1	3	formula
+formula	-1	-1	100	Formula della gilda degli stregoni
+formula	-1	-1	10000	Questa formula (se viene utilizzata da uno stregone di grado non inferiore a %z1) conferisce proprietà magiche a uno dei seguenti oggetti: %l1 Per effettuare la reazione è necessario %a1.
+formula	-1	-1	10001	Questa formula (se viene utilizzata da uno stregone di grado non inferiore a %z1) conferisce proprietà magiche a uno dei seguenti oggetti: %l1 Per effettuare la reazione sono necessari %a1 e %a2.
+formula	-1	-1	10002	Questa formula (se viene utilizzata da uno stregone di grado non inferiore a %z1) conferisce proprietà magiche a uno dei seguenti oggetti: %l1 Per effettuare la reazione sono necessari %a1, %a2 e %a3.
 formula_e	-1	-1	1	Formula
 formula_e	-1	-1	2	formule
 formula_e	-1	-1	3	formula

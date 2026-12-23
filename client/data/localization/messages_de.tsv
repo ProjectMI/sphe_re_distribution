@@ -3875,9 +3875,6 @@ crystal_attr_b	-1	-1	100	Gibt dem Besitzer zusätzliche Möglichkeiten. Das Attrib
 crystal_attr_c	-1	-1	1	Persistenzattribut
 crystal_attr_c	-1	-1	3	Persistenzattribut
 crystal_attr_c	-1	-1	100	Gibt dem Besitzer zusätzliche Möglichkeiten. Das Attribut hängt direkt vom Kristall in der Schlosstafel ab: Wenn der Kristall zerstört wird, werden alle Attribute entfernt.
-crystal_attr	-1	-1	1	Àòğèáóò îòğàæåíèÿ
-crystal_attr	-1	-1	3	àòğèáóò îòğàæåíèÿ
-crystal_attr	-1	-1	100	Íàäåëÿåò âëàäåëüöà äîïîëíèòåëüíûìè âîçìîæíîñòÿìè. Àòğèáóò íàïğÿìóş çàâèñèò îò êğèñòàëëà â ñêğèæàëè çàìêà: ïğè óíè÷òîæåíèè êğèñòàëëà âñå àòğèáóòû ñíèìàşòñÿ.
 crystal_attr_d	-1	-1	1	Reflexionsattribut
 crystal_attr_d	-1	-1	3	Reflexionsattribut
 crystal_attr_d	-1	-1	100	Gibt dem Besitzer zusätzliche Möglichkeiten. Das Attribut hängt direkt vom Kristall in der Schlosstafel ab: Wenn der Kristall zerstört wird, werden alle Attribute entfernt.
@@ -4385,6 +4382,13 @@ flag	6856	6861	1	Banner der Verteidiger
 flag	6856	6861	3	banner der Verteidiger
 flag	6862	6867	1	Standarte der Elemente
 flag	6862	6867	3	die Standarte der Elemente
+formula	-1	-1	1	Formel
+formula	-1	-1	2	formeln
+formula	-1	-1	3	formel
+formula	-1	-1	100	Die Formel der Zauberergilde
+formula	-1	-1	10000	Diese Formel (wenn sie von einem Zauberer mindestens der Stufe %z1 angewendet wird) verleiht einem der folgenden Gegenstände magische Eigenschaften: %l1 Für die Reaktion wird %a1 benötigt.
+formula	-1	-1	10001	Diese Formel (wenn sie von einem Zauberer mindestens der Stufe %z1 angewendet wird) verleiht einem der folgenden Gegenstände magische Eigenschaften: %l1 Für die Reaktion werden %a1 und %a2 benötigt.
+formula	-1	-1	10002	Diese Formel (wenn sie von einem Zauberer mindestens der Stufe %z1 angewendet wird) verleiht einem der folgenden Gegenstände magische Eigenschaften: %l1 Für die Reaktion werden %a1, %a2 und %a3 benötigt.
 formula_e	-1	-1	1	Formel
 formula_e	-1	-1	2	formeln
 formula_e	-1	-1	3	formel

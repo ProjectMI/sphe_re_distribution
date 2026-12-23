@@ -4382,6 +4382,13 @@ flag	6856	6861	1	Bandera de los defensores
 flag	6856	6861	3	bandera de los defensores
 flag	6862	6867	1	Estandarte de los elementos
 flag	6862	6867	3	estandarte de los elementos
+formula	-1	-1	1	Fórmula
+formula	-1	-1	2	fórmulas
+formula	-1	-1	3	fórmula
+formula	-1	-1	100	Fórmula del gremio de hechiceros
+formula	-1	-1	10000	Esta fórmula (si es aplicada por un mago de nivel no inferior %z1) otorga propiedades mágicas a uno de los siguientes elementos: %l1 Para llevar a cabo la reacción es necesario %a1.
+formula	-1	-1	10001	Esta fórmula (si es aplicada por un mago de nivel no inferior %z1) otorga propiedades mágicas a uno de los siguientes elementos: %l1 Para llevar a cabo la reacción es necesario %a1 y %a2.
+formula	-1	-1	10002	Esta fórmula (si es aplicada por un mago de nivel no inferior %z1) otorga propiedades mágicas a uno de los siguientes elementos: %l1 Para llevar a cabo la reacción es necesario %a1, %a2 y %a3.
 formula_e	-1	-1	1	Fórmula
 formula_e	-1	-1	2	fórmulas
 formula_e	-1	-1	3	fórmula

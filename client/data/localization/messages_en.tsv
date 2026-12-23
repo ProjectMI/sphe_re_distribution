@@ -4382,13 +4382,13 @@ flag	6856	6861	1	The Banner of the Defenders
 flag	6856	6861	3	The banner of the Defenders
 flag	6862	6867	1	The Standard of the Elements
 flag	6862	6867	3	The standard of the elements
-formula	-1	-1	1	Формула
-formula	-1	-1	2	формулы
-formula	-1	-1	3	формулу
-formula	-1	-1	100	Формула гильдии чародеев
-formula	-1	-1	10000	Эта формула (если её применяет чародей ступени не ниже %z1) придаёт волшебные свойства одному из следующих предметов: %l1 Для осуществления реакции необходим %a1.
-formula	-1	-1	10001	Эта формула (если её применяет чародей ступени не ниже %z1) придаёт волшебные свойства одному из следующих предметов: %l1 Для осуществления реакции необходимы %a1 и %a2.
-formula	-1	-1	10002	Эта формула (если её применяет чародей ступени не ниже %z1) придаёт волшебные свойства одному из следующих предметов: %l1 Для осуществления реакции необходимы %a1, %a2 и %a3.
+formula	-1	-1	1	The formula
+formula	-1	-1	2	formulas
+formula	-1	-1	3	the formula
+formula	-1	-1	100	The Sorcerers Guild Formula
+formula	-1	-1	10000	This formula (if applied by a sorcerer ranked %z1 or higher) gives magical properties to one of the following items: %l1 The reaction requires %a1.
+formula	-1	-1	10001	This formula (if applied by a sorcerer ranked %z1 or higher) gives magical properties to one of the following items: %l1 The reaction requires %a1 and %a2.
+formula	-1	-1	10002	This formula (if applied by a sorcerer ranked %z1 or higher) gives magical properties to one of the following items: %l1 The reaction requires %a1, %a2 and %a3.
 formula_e	-1	-1	1	The formula
 formula_e	-1	-1	2	formulas
 formula_e	-1	-1	3	the formula

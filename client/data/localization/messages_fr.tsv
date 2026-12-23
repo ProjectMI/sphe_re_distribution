@@ -4382,6 +4382,13 @@ flag	6856	6861	1	Bannière des défenseurs
 flag	6856	6861	3	bannière des défenseurs
 flag	6862	6867	1	Étendard des éléments
 flag	6862	6867	3	étendard des éléments
+formula	-1	-1	1	Formule
+formula	-1	-1	2	formules
+formula	-1	-1	3	formule
+formula	-1	-1	100	Formule de guilde des sorciers
+formula	-1	-1	10000	Cette formule (si elle est utilisée par un sorcier d'échelon %z1 ou plus) confère des propriétés magiques à l'un des objets suivants: %l1 Pour réaliser la réaction, il faut %a1.
+formula	-1	-1	10001	Cette formule (si elle est utilisée par un sorcier d'échelon %z1 ou plus) confère des propriétés magiques à l'un des objets suivants: %l1 Pour réaliser la réaction, il faut %a1 et %a2.
+formula	-1	-1	10002	Cette formule (si elle est utilisée par un sorcier d'échelon %z1 ou plus) confère des propriétés magiques à l'un des objets suivants: %l1 Pour réaliser la réaction, il faut %a1, %a2 et %a3.
 formula_e	-1	-1	1	Formule
 formula_e	-1	-1	2	formules
 formula_e	-1	-1	3	formule
