@@ -1,4 +1,5 @@
 client/Error.log
+client/logs/
 client/players/
 client/shader_cache/
 client/screenshots/

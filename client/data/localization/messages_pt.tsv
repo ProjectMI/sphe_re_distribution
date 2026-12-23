@@ -1356,6 +1356,8 @@ _sys	-1	-1	10566	A aplicação é impossível-primeiro obtenha uma especialidade.
 _sys	-1	-1	10567	A aplicação é impossível-você atingiu o nível mais alto da especialidade.
 _sys	-1	-1	10568	Não é possível aplicar-não há licenças suficientes na pilha.
 _sys	-1	-1	10569	Não é possível aplicar-um título ou grau inadequado.
+_sys	-1	-1	10570	%s destruído pela Ira Real
+_sys	-1	-1	10571	%s destruída pela Ira Real
 _teleports	-1	-1	1	Teletransporte
 _teleports	-1	-1	10	Você tem um karma muito ruim.
 _teleports	-1	-1	11	É necessária uma conta premium para o teletransporte.

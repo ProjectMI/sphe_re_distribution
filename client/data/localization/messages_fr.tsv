@@ -1356,6 +1356,8 @@ _sys	-1	-1	10566	L'application est impossible-obtenez d'abord une spécialité.
 _sys	-1	-1	10567	L'application est impossible-vous avez atteint le plus haut niveau de la spécialité.
 _sys	-1	-1	10568	L'application n'est pas possible - il n'y a pas assez de licences dans la pile.
 _sys	-1	-1	10569	L'application est impossible - titre ou degré inapproprié.
+_sys	-1	-1	10570	%s détruit par la Colère Royale
+_sys	-1	-1	10571	%s détruite par la Colère Royale
 _teleports	-1	-1	1	Téléportation
 _teleports	-1	-1	10	Vous avez un très mauvais Karma.
 _teleports	-1	-1	11	Un compte Premium est requis pour la téléportation.

@@ -1356,6 +1356,8 @@ _sys	-1	-1	10566	Application is impossible - first get a specialty.
 _sys	-1	-1	10567	Application is impossible - you have reached the highest level of specialty.
 _sys	-1	-1	10568	The application is not possible - there are not enough licenses in the stack.
 _sys	-1	-1	10569	Application is impossible - not a suitable title or degree.
+_sys	-1	-1	10570	%s destroyed by Royal Wrath
+_sys	-1	-1	10571	%s destroyed by Royal Wrath
 _teleports	-1	-1	1	Teleport
 _teleports	-1	-1	10	You have very bad karma.
 _teleports	-1	-1	11	A premium account is required for teleportation.

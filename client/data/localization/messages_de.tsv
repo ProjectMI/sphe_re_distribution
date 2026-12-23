@@ -1356,6 +1356,8 @@ _sys	-1	-1	10566	Die Anwendung ist unmöglich - holen Sie sich zuerst eine Spezia
 _sys	-1	-1	10567	Die Anwendung ist nicht möglich - Sie haben das höchste Niveau der Spezialität erreicht.
 _sys	-1	-1	10568	Die Anwendung ist nicht möglich - es gibt nicht genügend Lizenzen auf dem Stapel.
 _sys	-1	-1	10569	Die Anwendung ist nicht möglich - kein geeigneter Titel oder Grad.
+_sys	-1	-1	10570	%s durch den Königlichen Zorn vernichtet
+_sys	-1	-1	10571	%s durch den Königlichen Zorn vernichtet
 _teleports	-1	-1	1	Teleporter
 _teleports	-1	-1	10	Ihr habt sehr schlechtes Karma.
 _teleports	-1	-1	11	Für die Teleportation ist ein Premium-Konto erforderlich.
