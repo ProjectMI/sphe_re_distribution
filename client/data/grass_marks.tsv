@@ -4,6 +4,7 @@ effect	look	slot	strip_width	disc_radius	seconds	ember_seconds	wet_seconds
 567	fire	any	1.2	2.5	60	15	0
 490	meteor	any	6.0	3.0	90	20	0
 492	fire	any	0	5.0	90	20	0
+320	fire	any	0	2.5	60	15	0
 430	frost	any	1.4	3.5	45	0	60
 110	shock	any	0.8	1.5	60	0	0
 590	shock	any	0	1.5	60	0	0
