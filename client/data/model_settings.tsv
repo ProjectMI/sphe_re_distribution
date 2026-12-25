@@ -1,5 +1,4 @@
 model	lod_distance	lod_power	shadow_fade	shadow_scale	shadow_spread	landscape_shadow_alpha	vegetation_kind	ground_y	tree_dead_radius	tree_phase_multiplier
-ct_ubag	6									
 crt60				6						
 crt60a				6						
 crt61				7						
@@ -118,17 +117,17 @@ npc55b				3.5
 npc55c				3.5						
 npc55d				7						
 npc59				3.5						
-char04	0.5			1.8						
-char05	0.5			1.8						
-char13	0.5			1.8						
-char17	0.5			1.8						
-char19	0.5			1.8						
-char22	0.5			1.8						
-char23	0.5			1.8						
-char25	0.5			1.8						
-char26	0.5			1.8						
-char27	0.5			1.8						
-char32	0.5			1.8						
+char04				1.8						
+char05				1.8						
+char13				1.8						
+char17				1.8						
+char19				1.8						
+char22				1.8						
+char23				1.8						
+char25				1.8						
+char26				1.8						
+char27				1.8						
+char32				1.8						
 grass1	0.6									
 grass1_11							0			
 grass1_12							0			
@@ -230,9 +229,7 @@ tree_d02							3		2.6	10
 tree_d03							3		2.6	10
 tree_ny							3		1.7	10
 grass_02m							3		0.5	10
-tree700	0.4	0.2					3		1.7	10
-zeppilin	0.15									
-relic	0.3									
+tree700							3		1.7	10
 bush10							3		0.4	10
 bush30							3		0.23	10
 bush40							3		0.2	10
