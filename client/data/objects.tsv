@@ -1031,7 +1031,7 @@ id	variant_group	script	primary	primary_zone	secondary	secondary_zone	merge_mode
 2404		mg_mantrab	mg_mantra		mg_mantra			-60					24					2						2															3		5	180	30	1011	112		1000											
 2405		mg_mantrab	mg_mantra		mg_mantra			-39						42				4																					3		8		30	1010	124		1000											
 2406		mg_mantrab	mg_mantra		mg_mantra			-135						156														-321											3		7		55	869	109		1000											
-2407		mg_mantrab	mg_mantra		mg_mb_mg			-7												2		-20																	3		10	600	44					361						0				
+2407		mg_mantrab	mg_mantra		mg_mb_mg			-7												2		-20																	3		10	330	44					361						0				
 2410		mg_mantrab	mg_mantra		mg_mb_sw			-50										30																					3		8	600	25	1010	112		1000	390				mssl		3				
 2411		mg_mantrab	mg_mantra		mg_mb_sw			-80										120																					3		8	12	280	1010	148		1000	390				mssl		8				
 2412		mg_mantrab	mg_mantra		mg_mb_sp			-70										50																					3		8	960	40	1011	110		1000	390				msac		5				
@@ -1080,18 +1080,18 @@ id	variant_group	script	primary	primary_zone	secondary	secondary_zone	merge_mode
 2455		mg_mantrab	mg_mantra		mg_mb_ds			-30								10			2						-50	-20													3		4	300	56	882	3		1000	392				mbds		1				
 2456		mg_mantrab	mg_mantra		mg_mb_ds			-120								43			19						-155	-46													3		4	300	450	882	3		1000	392				mbds		5				
 2457		mg_mantrab	mg_mantra		mg_mb_ds			-250								87			21						-267	-84													3		4	300	680	882	3		1000	392				mbds		9				
-2459		mg_mantrab	mg_mantra		mg_mb_stk			-20												5	-9	-54																	3		15	530	25					387						0				
-2460		mg_mantrab	mg_mantra		mg_mb_stk			-48												24	-21	-163																	3		15	530	56					387						1				
-2461		mg_mantrab	mg_mantra		mg_mb_stk			-75												42	-46	-278																	3		15	530	94					387						2				
-2462		mg_mantrab	mg_mantra		mg_mb_stk			-100												66	-64	-381																	3		15	530	146					387						3				
-2463		mg_mantrab	mg_mantra		mg_mb_stk			-125												93	-82	-496																	3		15	530	276					387						4				
-2464		mg_mantrab	mg_mantra		mg_mb_stk			-150												123	-98	-603																	3		15	530	390					387						5				
-2465		mg_mantrab	mg_mantra		mg_mb_stk			-175												157	-119	-711																	3		15	530	611					387						6				
-2466		mg_mantrab	mg_mantra		mg_mb_stk			-200												193	-138	-827																	3		15	530	684					387						7				
-2467		mg_mantrab	mg_mantra		mg_mb_stk			-225												232	-157	-941																	3		15	530	764					387						8				
-2468		mg_mantrab	mg_mantra		mg_mb_stk			-250												274	-173	-1035																	3		15	530	892					387						9				
-2469		mg_mantrab	mg_mantra		mg_mb_stk			-275												320	-193	-1162																	3		15	530	1104					387						10				
-2470		mg_mantrab	mg_mantra		mg_mb_stk			-300												368	-209	-1253																	3		15	530	1225					387						11				
+2459		mg_mantrab	mg_mantra		mg_mb_stk			-20												5	-9	-54																	3		15	330	25					387						0				
+2460		mg_mantrab	mg_mantra		mg_mb_stk			-48												24	-21	-163																	3		15	330	56					387						1				
+2461		mg_mantrab	mg_mantra		mg_mb_stk			-75												42	-46	-278																	3		15	340	94					387						2				
+2462		mg_mantrab	mg_mantra		mg_mb_stk			-100												66	-64	-381																	3		15	340	146					387						3				
+2463		mg_mantrab	mg_mantra		mg_mb_stk			-125												93	-82	-496																	3		15	350	276					387						4				
+2464		mg_mantrab	mg_mantra		mg_mb_stk			-150												123	-98	-603																	3		15	350	390					387						5				
+2465		mg_mantrab	mg_mantra		mg_mb_stk			-175												157	-119	-711																	3		15	360	611					387						6				
+2466		mg_mantrab	mg_mantra		mg_mb_stk			-200												193	-138	-827																	3		15	360	684					387						7				
+2467		mg_mantrab	mg_mantra		mg_mb_stk			-225												232	-157	-941																	3		15	370	764					387						8				
+2468		mg_mantrab	mg_mantra		mg_mb_stk			-250												274	-173	-1035																	3		15	370	892					387						9				
+2469		mg_mantrab	mg_mantra		mg_mb_stk			-275												320	-193	-1162																	3		15	380	1104					387						10				
+2470		mg_mantrab	mg_mantra		mg_mb_stk			-300												368	-209	-1253																	3		15	380	1225					387						11				
 2471		mg_mantrab	mg_mantra		mg_mb_ag		-120	-700												55										-2000									3		12	7		2021	148		1000	457						2				
 2472		mg_mantrab	mg_mantra		mg_mb_ag		-200	-1400												130										-3000									3		12	8		2021	148		1000	457						5				
 2473		mg_mantrab	mg_mantra		mg_mb_ag		-300	-2150												240										-4000									3		12	9		2021	148		1000	457						8				
