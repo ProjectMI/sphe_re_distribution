@@ -6913,9 +6913,6 @@ pw_fb04	875	875	3	polvere di giustizia
 pw_fb04	876	876	1	Polvere degli spiriti maligni
 pw_fb04	876	876	2	polvere degli spiriti maligni
 pw_fb04	876	876	3	polvere degli spiriti maligni
-pw_fb05	6165	6170	1	Polvere di trattamento di gruppo
-pw_fb05	6165	6170	2	polvere di trattamento di gruppo
-pw_fb05	6165	6170	3	polvere di trattamento di gruppo
 pw_fb05	6171	6176	1	Polvere di rigenerazione di gruppo
 pw_fb05	6171	6176	2	polvere di rigenerazione di gruppo
 pw_fb05	6171	6176	3	polvere di rigenerazione di gruppo
@@ -7259,30 +7256,30 @@ scroll167	-1	-1	1	Ricetta della polvere del Tessitore (livello 6)
 scroll167	-1	-1	2	ricette della polvere del Tessitore (livello 6)
 scroll167	-1	-1	3	ricetta della polvere del Tessitore (livello 6)
 scroll167	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
-scroll168	-1	-1	1	Ricetta polvere di trattamento di gruppo (livello 1)
-scroll168	-1	-1	2	ricetta polvere di trattamento di gruppo (livello 1)
-scroll168	-1	-1	3	ricetta polvere di trattamento di gruppo (livello 1)
-scroll168	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
-scroll169	-1	-1	1	Ricetta polvere di trattamento di gruppo (livello 2)
-scroll169	-1	-1	2	ricette di polvere di trattamento di gruppo (livello 2)
-scroll169	-1	-1	3	ricetta polvere di trattamento di gruppo (livello 2)
-scroll169	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
-scroll170	-1	-1	1	Ricetta polvere di trattamento di gruppo (livello 3)
-scroll170	-1	-1	2	ricette di polvere di trattamento di gruppo (livello 3)
-scroll170	-1	-1	3	ricetta polvere di trattamento di gruppo (livello 3)
-scroll170	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
-scroll171	-1	-1	1	Ricetta polvere di trattamento di gruppo (livello 4)
-scroll171	-1	-1	2	ricette di polvere di trattamento di gruppo (livello 4)
-scroll171	-1	-1	3	ricetta polvere di trattamento di gruppo (livello 4)
-scroll171	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
-scroll172	-1	-1	1	Ricetta polvere di trattamento di gruppo (livello 5)
-scroll172	-1	-1	2	ricette di polvere di trattamento di gruppo (livello 5)
-scroll172	-1	-1	3	ricetta polvere di trattamento di gruppo (livello 5)
-scroll172	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
-scroll173	-1	-1	1	Ricetta polvere di trattamento di gruppo (livello 6)
-scroll173	-1	-1	2	ricette di polvere di trattamento di gruppo (livello 6)
-scroll173	-1	-1	3	ricetta polvere di trattamento di gruppo (livello 6)
-scroll173	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della polvere magica. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
+scroll168	-1	-1	1	Ricetta della carica del bastone di recupero (livello 1)
+scroll168	-1	-1	2	ricette della carica del bastone di recupero (livello 1)
+scroll168	-1	-1	3	ricetta della carica del bastone di recupero (livello 1)
+scroll168	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della carica del bastone. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
+scroll169	-1	-1	1	Ricetta della carica del bastone di recupero (livello 2)
+scroll169	-1	-1	2	ricette della carica del bastone di recupero (livello 2)
+scroll169	-1	-1	3	ricetta della carica del bastone di recupero (livello 2)
+scroll169	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della carica del bastone. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
+scroll170	-1	-1	1	Ricetta della carica del bastone di recupero (livello 3)
+scroll170	-1	-1	2	ricette della carica del bastone di recupero (livello 3)
+scroll170	-1	-1	3	ricetta della carica del bastone di recupero (livello 3)
+scroll170	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della carica del bastone. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
+scroll171	-1	-1	1	Ricetta della carica del bastone di recupero (livello 4)
+scroll171	-1	-1	2	ricette della carica del bastone di recupero (livello 4)
+scroll171	-1	-1	3	ricetta della carica del bastone di recupero (livello 4)
+scroll171	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della carica del bastone. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
+scroll172	-1	-1	1	Ricetta della carica del bastone di recupero (livello 5)
+scroll172	-1	-1	2	ricette della carica del bastone di recupero (livello 5)
+scroll172	-1	-1	3	ricetta della carica del bastone di recupero (livello 5)
+scroll172	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della carica del bastone. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
+scroll173	-1	-1	1	Ricetta della carica del bastone di recupero (livello 6)
+scroll173	-1	-1	2	ricette della carica del bastone di recupero (livello 6)
+scroll173	-1	-1	3	ricetta della carica del bastone di recupero (livello 6)
+scroll173	-1	-1	100	Ecco un rotolo con una descrizione della ricetta della carica del bastone. Dietro ogni ricetta si nasconde il lavoro scrupoloso e lungo di diverse generazioni di maghi. Per non perdere una pergamena così preziosa, salvala in un ricettario speciale.
 scroll174	-1	-1	1	Ricetta polvere di rigenerazione di gruppo (1 Fase)
 scroll174	-1	-1	2	ricette di polvere di rigenerazione di gruppo (1 Fase)
 scroll174	-1	-1	3	ricetta polvere di rigenerazione di gruppo (1 Fase)
@@ -7598,6 +7595,30 @@ specit_flag	6862	6867	3	stendardo degli elementi
 st_brushwood	-1	-1	1	rami secchi
 st_brushwood	-1	-1	2	rami secchi
 st_brushwood	-1	-1	3	rami secchi
+st_charge	6189	6189	1	Carica del bastone di recupero I
+st_charge	6189	6189	2	cariche del bastone di recupero I
+st_charge	6189	6189	3	carica del bastone di recupero I
+st_charge	6189	6189	10	Cariche che restituisce al bastone di recupero: %d. Va bene solo per un bastone di livello %d. Trascina la carica sul bastone.
+st_charge	6190	6190	1	Carica del bastone di recupero II
+st_charge	6190	6190	2	cariche del bastone di recupero II
+st_charge	6190	6190	3	carica del bastone di recupero II
+st_charge	6190	6190	10	Cariche che restituisce al bastone di recupero: %d. Va bene solo per un bastone di livello %d. Trascina la carica sul bastone.
+st_charge	6191	6191	1	Carica del bastone di recupero III
+st_charge	6191	6191	2	cariche del bastone di recupero III
+st_charge	6191	6191	3	carica del bastone di recupero III
+st_charge	6191	6191	10	Cariche che restituisce al bastone di recupero: %d. Va bene solo per un bastone di livello %d. Trascina la carica sul bastone.
+st_charge	6192	6192	1	Carica del bastone di recupero IV
+st_charge	6192	6192	2	cariche del bastone di recupero IV
+st_charge	6192	6192	3	carica del bastone di recupero IV
+st_charge	6192	6192	10	Cariche che restituisce al bastone di recupero: %d. Va bene solo per un bastone di livello %d. Trascina la carica sul bastone.
+st_charge	6193	6193	1	Carica del bastone di recupero V
+st_charge	6193	6193	2	cariche del bastone di recupero V
+st_charge	6193	6193	3	carica del bastone di recupero V
+st_charge	6193	6193	10	Cariche che restituisce al bastone di recupero: %d. Va bene solo per un bastone di livello %d. Trascina la carica sul bastone.
+st_charge	6194	6194	1	Carica del bastone di recupero VI
+st_charge	6194	6194	2	cariche del bastone di recupero VI
+st_charge	6194	6194	3	carica del bastone di recupero VI
+st_charge	6194	6194	10	Cariche che restituisce al bastone di recupero: %d. Va bene solo per un bastone di livello %d. Trascina la carica sul bastone.
 st_chern	-1	-1	1	Calamaio
 st_chern	-1	-1	3	Calamaio
 st_chern	-1	-1	5	completa

@@ -6913,9 +6913,6 @@ pw_fb04	875	875	3	pó da Justiça
 pw_fb04	876	876	1	Pó do mal
 pw_fb04	876	876	2	pó do mal
 pw_fb04	876	876	3	pó do mal
-pw_fb05	6165	6170	1	Pó de tratamento em grupo
-pw_fb05	6165	6170	2	pó de tratamento em grupo
-pw_fb05	6165	6170	3	pó de tratamento em grupo
 pw_fb05	6171	6176	1	Pó de regeneração em grupo
 pw_fb05	6171	6176	2	pó de regeneração em grupo
 pw_fb05	6171	6176	3	pó de regeneração em grupo
@@ -7259,30 +7256,30 @@ scroll167	-1	-1	1	Receita de pó de Tecelão (etapa 6)
 scroll167	-1	-1	2	receitas de pó de Tecelão (etapa 6)
 scroll167	-1	-1	3	receita de pó de Tecelão (etapa 6)
 scroll167	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
-scroll168	-1	-1	1	Receita de pó de tratamento em grupo (etapa 1)
-scroll168	-1	-1	2	receita de pó de tratamento em grupo (etapa 1)
-scroll168	-1	-1	3	receita de pó de tratamento em grupo (etapa 1)
-scroll168	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
-scroll169	-1	-1	1	Receita de pó de tratamento em grupo (etapa 2)
-scroll169	-1	-1	2	receitas de pó de tratamento em grupo (etapa 2)
-scroll169	-1	-1	3	receita de pó de tratamento em grupo (etapa 2)
-scroll169	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
-scroll170	-1	-1	1	Receita de pó de tratamento em grupo (etapa 3)
-scroll170	-1	-1	2	receitas de pó de tratamento em grupo (etapa 3)
-scroll170	-1	-1	3	receita de pó de tratamento em grupo (etapa 3)
-scroll170	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
-scroll171	-1	-1	1	Receita de pó de tratamento em grupo (etapa 4)
-scroll171	-1	-1	2	receitas de pó de tratamento em grupo (etapa 4)
-scroll171	-1	-1	3	receita de pó de tratamento em grupo (etapa 4)
-scroll171	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
-scroll172	-1	-1	1	Receita de pó de tratamento em grupo (etapa 5)
-scroll172	-1	-1	2	receitas de pó de tratamento em grupo (etapa 5)
-scroll172	-1	-1	3	receita de pó de tratamento em grupo (etapa 5)
-scroll172	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
-scroll173	-1	-1	1	Receita de pó de tratamento em grupo (etapa 6)
-scroll173	-1	-1	2	receitas de pó de tratamento em grupo (etapa 6)
-scroll173	-1	-1	3	receita de pó de tratamento em grupo (etapa 6)
-scroll173	-1	-1	100	Tens um pergaminho com uma receita para um pó mágico. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
+scroll168	-1	-1	1	Receita da carga do cajado de restauração (etapa 1)
+scroll168	-1	-1	2	receitas da carga do cajado de restauração (etapa 1)
+scroll168	-1	-1	3	receita da carga do cajado de restauração (etapa 1)
+scroll168	-1	-1	100	Tens um pergaminho com uma receita para uma carga de cajado. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
+scroll169	-1	-1	1	Receita da carga do cajado de restauração (etapa 2)
+scroll169	-1	-1	2	receitas da carga do cajado de restauração (etapa 2)
+scroll169	-1	-1	3	receita da carga do cajado de restauração (etapa 2)
+scroll169	-1	-1	100	Tens um pergaminho com uma receita para uma carga de cajado. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
+scroll170	-1	-1	1	Receita da carga do cajado de restauração (etapa 3)
+scroll170	-1	-1	2	receitas da carga do cajado de restauração (etapa 3)
+scroll170	-1	-1	3	receita da carga do cajado de restauração (etapa 3)
+scroll170	-1	-1	100	Tens um pergaminho com uma receita para uma carga de cajado. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
+scroll171	-1	-1	1	Receita da carga do cajado de restauração (etapa 4)
+scroll171	-1	-1	2	receitas da carga do cajado de restauração (etapa 4)
+scroll171	-1	-1	3	receita da carga do cajado de restauração (etapa 4)
+scroll171	-1	-1	100	Tens um pergaminho com uma receita para uma carga de cajado. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
+scroll172	-1	-1	1	Receita da carga do cajado de restauração (etapa 5)
+scroll172	-1	-1	2	receitas da carga do cajado de restauração (etapa 5)
+scroll172	-1	-1	3	receita da carga do cajado de restauração (etapa 5)
+scroll172	-1	-1	100	Tens um pergaminho com uma receita para uma carga de cajado. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
+scroll173	-1	-1	1	Receita da carga do cajado de restauração (etapa 6)
+scroll173	-1	-1	2	receitas da carga do cajado de restauração (etapa 6)
+scroll173	-1	-1	3	receita da carga do cajado de restauração (etapa 6)
+scroll173	-1	-1	100	Tens um pergaminho com uma receita para uma carga de cajado. Por trás de cada receita está o trabalho árduo e duradouro de várias gerações de Magos. Para não perder um pergaminho tão valioso, guarde-o em um livro especial de receitas.
 scroll174	-1	-1	1	Receita de pó de regeneração em grupo (etapa 1)
 scroll174	-1	-1	2	receitas de pó de regeneração em grupo (etapa 1)
 scroll174	-1	-1	3	receita de pó de regeneração em grupo (etapa 1)
@@ -7598,6 +7595,30 @@ specit_flag	6862	6867	3	estandarte dos elementos
 st_brushwood	-1	-1	1	madeira
 st_brushwood	-1	-1	2	madeira
 st_brushwood	-1	-1	3	madeira
+st_charge	6189	6189	1	Carga do cajado de restauração I
+st_charge	6189	6189	2	cargas do cajado de restauração I
+st_charge	6189	6189	3	carga do cajado de restauração I
+st_charge	6189	6189	10	Cargas que devolve ao cajado de restauração: %d. Só serve para um cajado da etapa %d. Arraste a carga para o cajado.
+st_charge	6190	6190	1	Carga do cajado de restauração II
+st_charge	6190	6190	2	cargas do cajado de restauração II
+st_charge	6190	6190	3	carga do cajado de restauração II
+st_charge	6190	6190	10	Cargas que devolve ao cajado de restauração: %d. Só serve para um cajado da etapa %d. Arraste a carga para o cajado.
+st_charge	6191	6191	1	Carga do cajado de restauração III
+st_charge	6191	6191	2	cargas do cajado de restauração III
+st_charge	6191	6191	3	carga do cajado de restauração III
+st_charge	6191	6191	10	Cargas que devolve ao cajado de restauração: %d. Só serve para um cajado da etapa %d. Arraste a carga para o cajado.
+st_charge	6192	6192	1	Carga do cajado de restauração IV
+st_charge	6192	6192	2	cargas do cajado de restauração IV
+st_charge	6192	6192	3	carga do cajado de restauração IV
+st_charge	6192	6192	10	Cargas que devolve ao cajado de restauração: %d. Só serve para um cajado da etapa %d. Arraste a carga para o cajado.
+st_charge	6193	6193	1	Carga do cajado de restauração V
+st_charge	6193	6193	2	cargas do cajado de restauração V
+st_charge	6193	6193	3	carga do cajado de restauração V
+st_charge	6193	6193	10	Cargas que devolve ao cajado de restauração: %d. Só serve para um cajado da etapa %d. Arraste a carga para o cajado.
+st_charge	6194	6194	1	Carga do cajado de restauração VI
+st_charge	6194	6194	2	cargas do cajado de restauração VI
+st_charge	6194	6194	3	carga do cajado de restauração VI
+st_charge	6194	6194	10	Cargas que devolve ao cajado de restauração: %d. Só serve para um cajado da etapa %d. Arraste a carga para o cajado.
 st_chern	-1	-1	1	Tinteiro
 st_chern	-1	-1	3	tinteiro
 st_chern	-1	-1	5	cheio

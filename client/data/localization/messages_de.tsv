@@ -6913,9 +6913,6 @@ pw_fb04	875	875	3	pulver der Gerechtigkeit
 pw_fb04	876	876	1	Das Pulver des Bösen
 pw_fb04	876	876	2	das Pulver des Bösen
 pw_fb04	876	876	3	das Pulver des Bösen
-pw_fb05	6165	6170	1	Gruppenheilungspulver
-pw_fb05	6165	6170	2	gruppenheilungspulver
-pw_fb05	6165	6170	3	gruppenheilungspulver
 pw_fb05	6171	6176	1	Pulver der Gruppenregeneration
 pw_fb05	6171	6176	2	pulver der Gruppenregeneration
 pw_fb05	6171	6176	3	pulver der Gruppenregeneration
@@ -7259,30 +7256,30 @@ scroll167	-1	-1	1	Weberpulver Rezept (Stufe 6)
 scroll167	-1	-1	2	Weberpulver Rezepte (Stufe 6)
 scroll167	-1	-1	3	weberpulver Rezept (Stufe 6)
 scroll167	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
-scroll168	-1	-1	1	Rezept für Gruppenheilungspulver (1 Stufe)
-scroll168	-1	-1	2	rezept für Gruppenheilungspulver (1 Stufe)
-scroll168	-1	-1	3	rezept für Gruppenheilungspulver (1 Stufe)
-scroll168	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
-scroll169	-1	-1	1	Rezept für Gruppenheilungspulver (Stufe 2)
-scroll169	-1	-1	2	rezepte für Gruppenheilungspulver (Stufe 2)
-scroll169	-1	-1	3	rezept für Gruppenheilungspulver (Stufe 2)
-scroll169	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
-scroll170	-1	-1	1	Rezept für Gruppenbehandlung Pulver (Stufe 3)
-scroll170	-1	-1	2	rezepte für Gruppenbehandlung Pulver (Stufe 3)
-scroll170	-1	-1	3	rezept für Gruppenbehandlung Pulver (Stufe 3)
-scroll170	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
-scroll171	-1	-1	1	Rezept für Gruppenbehandlung Pulver (Stufe 4)
-scroll171	-1	-1	2	rezepte für Gruppenbehandlung Pulver (Stufe 4)
-scroll171	-1	-1	3	rezept für Gruppenbehandlung Pulver (Stufe 4)
-scroll171	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
-scroll172	-1	-1	1	Rezept für Gruppenbehandlung Pulver (Stufe 5)
-scroll172	-1	-1	2	rezepte für Gruppenbehandlung Pulver (Stufe 5)
-scroll172	-1	-1	3	rezept für Gruppenbehandlung Pulver (Stufe 5)
-scroll172	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
-scroll173	-1	-1	1	Rezept für Gruppenbehandlung Pulver (Stufe 6)
-scroll173	-1	-1	2	rezepte für Gruppenbehandlung Pulver (Stufe 6)
-scroll173	-1	-1	3	rezept für Gruppenbehandlung Pulver (Stufe 6)
-scroll173	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für magisches Pulver. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
+scroll168	-1	-1	1	Rezept für die Ladung des Stabs der Wiederherstellung (Stufe 1)
+scroll168	-1	-1	2	rezepte für die Ladung des Stabs der Wiederherstellung (Stufe 1)
+scroll168	-1	-1	3	rezept für die Ladung des Stabs der Wiederherstellung (Stufe 1)
+scroll168	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für eine Stabladung. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
+scroll169	-1	-1	1	Rezept für die Ladung des Stabs der Wiederherstellung (Stufe 2)
+scroll169	-1	-1	2	rezepte für die Ladung des Stabs der Wiederherstellung (Stufe 2)
+scroll169	-1	-1	3	rezept für die Ladung des Stabs der Wiederherstellung (Stufe 2)
+scroll169	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für eine Stabladung. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
+scroll170	-1	-1	1	Rezept für die Ladung des Stabs der Wiederherstellung (Stufe 3)
+scroll170	-1	-1	2	rezepte für die Ladung des Stabs der Wiederherstellung (Stufe 3)
+scroll170	-1	-1	3	rezept für die Ladung des Stabs der Wiederherstellung (Stufe 3)
+scroll170	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für eine Stabladung. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
+scroll171	-1	-1	1	Rezept für die Ladung des Stabs der Wiederherstellung (Stufe 4)
+scroll171	-1	-1	2	rezepte für die Ladung des Stabs der Wiederherstellung (Stufe 4)
+scroll171	-1	-1	3	rezept für die Ladung des Stabs der Wiederherstellung (Stufe 4)
+scroll171	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für eine Stabladung. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
+scroll172	-1	-1	1	Rezept für die Ladung des Stabs der Wiederherstellung (Stufe 5)
+scroll172	-1	-1	2	rezepte für die Ladung des Stabs der Wiederherstellung (Stufe 5)
+scroll172	-1	-1	3	rezept für die Ladung des Stabs der Wiederherstellung (Stufe 5)
+scroll172	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für eine Stabladung. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
+scroll173	-1	-1	1	Rezept für die Ladung des Stabs der Wiederherstellung (Stufe 6)
+scroll173	-1	-1	2	rezepte für die Ladung des Stabs der Wiederherstellung (Stufe 6)
+scroll173	-1	-1	3	rezept für die Ladung des Stabs der Wiederherstellung (Stufe 6)
+scroll173	-1	-1	100	Vor dir liegt eine Schriftrolle mit einer Beschreibung des Rezepts für eine Stabladung. Hinter jedem Rezept verbirgt sich die mühsame und lange Arbeit mehrerer Generationen von Magiern. Um eine so wertvolle Schriftrolle nicht zu verlieren, behalte sie in einem speziellen Rezeptbuch.
 scroll174	-1	-1	1	Rezept für Gruppenregenerationspulver (1 Stufe)
 scroll174	-1	-1	2	Gruppenregenerationspulverrezepte (1 Stufe)
 scroll174	-1	-1	3	rezept für Gruppenregenerationspulver (1 Stufe)
@@ -7598,6 +7595,30 @@ specit_flag	6862	6867	3	die Standarte der Elemente
 st_brushwood	-1	-1	1	reisig
 st_brushwood	-1	-1	2	reisig
 st_brushwood	-1	-1	3	reisig
+st_charge	6189	6189	1	Ladung für den Stab der Wiederherstellung I
+st_charge	6189	6189	2	ladungen für den Stab der Wiederherstellung I
+st_charge	6189	6189	3	ladung für den Stab der Wiederherstellung I
+st_charge	6189	6189	10	Ladungen, die der Stab der Wiederherstellung erhält: %d. Passt nur zu einem Stab der Stufe %d. Ziehe die Ladung auf den Stab.
+st_charge	6190	6190	1	Ladung für den Stab der Wiederherstellung II
+st_charge	6190	6190	2	ladungen für den Stab der Wiederherstellung II
+st_charge	6190	6190	3	ladung für den Stab der Wiederherstellung II
+st_charge	6190	6190	10	Ladungen, die der Stab der Wiederherstellung erhält: %d. Passt nur zu einem Stab der Stufe %d. Ziehe die Ladung auf den Stab.
+st_charge	6191	6191	1	Ladung für den Stab der Wiederherstellung III
+st_charge	6191	6191	2	ladungen für den Stab der Wiederherstellung III
+st_charge	6191	6191	3	ladung für den Stab der Wiederherstellung III
+st_charge	6191	6191	10	Ladungen, die der Stab der Wiederherstellung erhält: %d. Passt nur zu einem Stab der Stufe %d. Ziehe die Ladung auf den Stab.
+st_charge	6192	6192	1	Ladung für den Stab der Wiederherstellung IV
+st_charge	6192	6192	2	ladungen für den Stab der Wiederherstellung IV
+st_charge	6192	6192	3	ladung für den Stab der Wiederherstellung IV
+st_charge	6192	6192	10	Ladungen, die der Stab der Wiederherstellung erhält: %d. Passt nur zu einem Stab der Stufe %d. Ziehe die Ladung auf den Stab.
+st_charge	6193	6193	1	Ladung für den Stab der Wiederherstellung V
+st_charge	6193	6193	2	ladungen für den Stab der Wiederherstellung V
+st_charge	6193	6193	3	ladung für den Stab der Wiederherstellung V
+st_charge	6193	6193	10	Ladungen, die der Stab der Wiederherstellung erhält: %d. Passt nur zu einem Stab der Stufe %d. Ziehe die Ladung auf den Stab.
+st_charge	6194	6194	1	Ladung für den Stab der Wiederherstellung VI
+st_charge	6194	6194	2	ladungen für den Stab der Wiederherstellung VI
+st_charge	6194	6194	3	ladung für den Stab der Wiederherstellung VI
+st_charge	6194	6194	10	Ladungen, die der Stab der Wiederherstellung erhält: %d. Passt nur zu einem Stab der Stufe %d. Ziehe die Ladung auf den Stab.
 st_chern	-1	-1	1	Tintenfass
 st_chern	-1	-1	3	tintenfass
 st_chern	-1	-1	5	voll

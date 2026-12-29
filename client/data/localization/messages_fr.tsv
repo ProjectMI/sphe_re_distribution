@@ -6913,9 +6913,6 @@ pw_fb04	875	875	3	poudre d'équité
 pw_fb04	876	876	1	Poudre des forces impures
 pw_fb04	876	876	2	poudre des forces impures
 pw_fb04	876	876	3	poudre des forces impures
-pw_fb05	6165	6170	1	Poudre de traitement de groupe
-pw_fb05	6165	6170	2	poudre de traitement de groupe
-pw_fb05	6165	6170	3	poudre de traitement de groupe
 pw_fb05	6171	6176	1	Poudre de régénération de groupe
 pw_fb05	6171	6176	2	poudre de régénération de groupe
 pw_fb05	6171	6176	3	poudre de régénération de groupe
@@ -7259,30 +7256,30 @@ scroll167	-1	-1	1	Recette de poudre de Tisserand (6 étapes)
 scroll167	-1	-1	2	recettes de poudre de Tisserand (6 étapes)
 scroll167	-1	-1	3	recette de poudre de Tisserand (6 étapes)
 scroll167	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
-scroll168	-1	-1	1	Recette de poudre de traitement de groupe (1 étape)
-scroll168	-1	-1	2	recette de poudre de traitement de groupe (1 étape)
-scroll168	-1	-1	3	recette de poudre de traitement de groupe (1 étape)
-scroll168	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
-scroll169	-1	-1	1	Recette de poudre de traitement de groupe (2 étapes)
-scroll169	-1	-1	2	recettes de poudre de traitement de groupe (2 étapes)
-scroll169	-1	-1	3	recette de poudre de traitement de groupe (2 étapes)
-scroll169	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
-scroll170	-1	-1	1	Recette de poudre de traitement de groupe (3 étapes)
-scroll170	-1	-1	2	recettes de poudre de traitement de groupe (3 étapes)
-scroll170	-1	-1	3	recette de poudre de traitement de groupe (3 étapes)
-scroll170	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
-scroll171	-1	-1	1	Recette de poudre de traitement de groupe (4 étapes)
-scroll171	-1	-1	2	recettes de poudre de traitement de groupe (4 étapes)
-scroll171	-1	-1	3	recette de poudre de traitement de groupe (4 étapes)
-scroll171	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
-scroll172	-1	-1	1	Recette de poudre de traitement de groupe (5 étapes)
-scroll172	-1	-1	2	recettes de poudre de traitement de groupe (5 étapes)
-scroll172	-1	-1	3	recette de poudre de traitement de groupe (5 étapes)
-scroll172	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
-scroll173	-1	-1	1	Recette de poudre de traitement de groupe (6 étapes)
-scroll173	-1	-1	2	recettes de poudre de traitement de groupe (6 étapes)
-scroll173	-1	-1	3	recette de poudre de traitement de groupe (6 étapes)
-scroll173	-1	-1	100	Voici un parchemin décrivant la recette de la poudre magique. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
+scroll168	-1	-1	1	Recette de la charge du bâton de restauration (étape 1)
+scroll168	-1	-1	2	recettes de la charge du bâton de restauration (étape 1)
+scroll168	-1	-1	3	recette de la charge du bâton de restauration (étape 1)
+scroll168	-1	-1	100	Voici un parchemin décrivant la recette de la charge de bâton. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
+scroll169	-1	-1	1	Recette de la charge du bâton de restauration (étape 2)
+scroll169	-1	-1	2	recettes de la charge du bâton de restauration (étape 2)
+scroll169	-1	-1	3	recette de la charge du bâton de restauration (étape 2)
+scroll169	-1	-1	100	Voici un parchemin décrivant la recette de la charge de bâton. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
+scroll170	-1	-1	1	Recette de la charge du bâton de restauration (étape 3)
+scroll170	-1	-1	2	recettes de la charge du bâton de restauration (étape 3)
+scroll170	-1	-1	3	recette de la charge du bâton de restauration (étape 3)
+scroll170	-1	-1	100	Voici un parchemin décrivant la recette de la charge de bâton. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
+scroll171	-1	-1	1	Recette de la charge du bâton de restauration (étape 4)
+scroll171	-1	-1	2	recettes de la charge du bâton de restauration (étape 4)
+scroll171	-1	-1	3	recette de la charge du bâton de restauration (étape 4)
+scroll171	-1	-1	100	Voici un parchemin décrivant la recette de la charge de bâton. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
+scroll172	-1	-1	1	Recette de la charge du bâton de restauration (étape 5)
+scroll172	-1	-1	2	recettes de la charge du bâton de restauration (étape 5)
+scroll172	-1	-1	3	recette de la charge du bâton de restauration (étape 5)
+scroll172	-1	-1	100	Voici un parchemin décrivant la recette de la charge de bâton. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
+scroll173	-1	-1	1	Recette de la charge du bâton de restauration (étape 6)
+scroll173	-1	-1	2	recettes de la charge du bâton de restauration (étape 6)
+scroll173	-1	-1	3	recette de la charge du bâton de restauration (étape 6)
+scroll173	-1	-1	100	Voici un parchemin décrivant la recette de la charge de bâton. Derrière chaque recette se cache le travail minutieux et prolongé de plusieurs générations de magiciens. Afin de ne pas perdre un parchemin si précieux, enregistrez-le dans un livre de recettes spécial.
 scroll174	-1	-1	1	Recette de poudre de régénération de groupe (1er échelon)
 scroll174	-1	-1	2	recettes de poudre de régénération de groupe (1er échelon)
 scroll174	-1	-1	3	recette de poudre de régénération de groupe (1er échelon)
@@ -7598,6 +7595,30 @@ specit_flag	6862	6867	3	étendard des éléments
 st_brushwood	-1	-1	1	broussailles
 st_brushwood	-1	-1	2	broussailles
 st_brushwood	-1	-1	3	broussailles
+st_charge	6189	6189	1	Charge du bâton de restauration I
+st_charge	6189	6189	2	charges du bâton de restauration I
+st_charge	6189	6189	3	charge du bâton de restauration I
+st_charge	6189	6189	10	Charges rendues au bâton de restauration : %d. Ne convient qu'à un bâton de l'étape %d. Faites glisser la charge sur le bâton.
+st_charge	6190	6190	1	Charge du bâton de restauration II
+st_charge	6190	6190	2	charges du bâton de restauration II
+st_charge	6190	6190	3	charge du bâton de restauration II
+st_charge	6190	6190	10	Charges rendues au bâton de restauration : %d. Ne convient qu'à un bâton de l'étape %d. Faites glisser la charge sur le bâton.
+st_charge	6191	6191	1	Charge du bâton de restauration III
+st_charge	6191	6191	2	charges du bâton de restauration III
+st_charge	6191	6191	3	charge du bâton de restauration III
+st_charge	6191	6191	10	Charges rendues au bâton de restauration : %d. Ne convient qu'à un bâton de l'étape %d. Faites glisser la charge sur le bâton.
+st_charge	6192	6192	1	Charge du bâton de restauration IV
+st_charge	6192	6192	2	charges du bâton de restauration IV
+st_charge	6192	6192	3	charge du bâton de restauration IV
+st_charge	6192	6192	10	Charges rendues au bâton de restauration : %d. Ne convient qu'à un bâton de l'étape %d. Faites glisser la charge sur le bâton.
+st_charge	6193	6193	1	Charge du bâton de restauration V
+st_charge	6193	6193	2	charges du bâton de restauration V
+st_charge	6193	6193	3	charge du bâton de restauration V
+st_charge	6193	6193	10	Charges rendues au bâton de restauration : %d. Ne convient qu'à un bâton de l'étape %d. Faites glisser la charge sur le bâton.
+st_charge	6194	6194	1	Charge du bâton de restauration VI
+st_charge	6194	6194	2	charges du bâton de restauration VI
+st_charge	6194	6194	3	charge du bâton de restauration VI
+st_charge	6194	6194	10	Charges rendues au bâton de restauration : %d. Ne convient qu'à un bâton de l'étape %d. Faites glisser la charge sur le bâton.
 st_chern	-1	-1	1	Encrier
 st_chern	-1	-1	3	encrier
 st_chern	-1	-1	5	plein

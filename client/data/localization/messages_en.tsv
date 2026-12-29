@@ -6913,9 +6913,6 @@ pw_fb04	875	875	3	Powder of justice
 pw_fb04	876	876	1	The powder of evil spirits
 pw_fb04	876	876	2	The powder of evil spirits
 pw_fb04	876	876	3	The powder of evil spirits
-pw_fb05	6165	6170	1	Group Treatment Powder
-pw_fb05	6165	6170	2	group treatment powder
-pw_fb05	6165	6170	3	group treatment powder
 pw_fb05	6171	6176	1	Group Regeneration Powder
 pw_fb05	6171	6176	2	group regeneration powder
 pw_fb05	6171	6176	3	group regeneration powder
@@ -7259,30 +7256,30 @@ scroll167	-1	-1	1	Weaver's Powder Recipe (Step 6)
 scroll167	-1	-1	2	Weaver's Powder Recipes (Step 6)
 scroll167	-1	-1	3	Weaver's Powder Recipe (Step 6)
 scroll167	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
-scroll168	-1	-1	1	Group Treatment Powder Recipe (1 stage)
-scroll168	-1	-1	2	group treatment powder recipe (1 stage)
-scroll168	-1	-1	3	group treatment powder recipe (1 stage)
-scroll168	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
-scroll169	-1	-1	1	Group Treatment Powder Recipe (2nd stage)
-scroll169	-1	-1	2	group treatment powder recipes (2nd stage)
-scroll169	-1	-1	3	group treatment powder recipe (2nd stage)
-scroll169	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
-scroll170	-1	-1	1	Group Treatment Powder Recipe (Stage 3)
-scroll170	-1	-1	2	group treatment powder recipes (Stage 3)
-scroll170	-1	-1	3	group treatment powder recipe (Stage 3)
-scroll170	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
-scroll171	-1	-1	1	Group Treatment Powder Recipe (Stage 4)
-scroll171	-1	-1	2	group treatment powder recipes (4th stage)
-scroll171	-1	-1	3	group treatment powder recipe (Stage 4)
-scroll171	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
-scroll172	-1	-1	1	Group Treatment Powder Recipe (Step 5)
-scroll172	-1	-1	2	group treatment powder recipes (Step 5)
-scroll172	-1	-1	3	Group treatment powder recipe (Step 5)
-scroll172	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
-scroll173	-1	-1	1	Group Treatment Powder Recipe (Step 6)
-scroll173	-1	-1	2	group treatment powder recipes (Step 6)
-scroll173	-1	-1	3	group treatment powder recipe (Step 6)
-scroll173	-1	-1	100	In front of you is a scroll with a description of the recipe for magic powder. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
+scroll168	-1	-1	1	Restoration Staff Recharger Recipe (Stage 1)
+scroll168	-1	-1	2	restoration staff recharger recipes (Stage 1)
+scroll168	-1	-1	3	restoration staff recharger recipe (Stage 1)
+scroll168	-1	-1	100	In front of you is a scroll with a description of the recipe for a staff recharger. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
+scroll169	-1	-1	1	Restoration Staff Recharger Recipe (Stage 2)
+scroll169	-1	-1	2	restoration staff recharger recipes (Stage 2)
+scroll169	-1	-1	3	restoration staff recharger recipe (Stage 2)
+scroll169	-1	-1	100	In front of you is a scroll with a description of the recipe for a staff recharger. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
+scroll170	-1	-1	1	Restoration Staff Recharger Recipe (Stage 3)
+scroll170	-1	-1	2	restoration staff recharger recipes (Stage 3)
+scroll170	-1	-1	3	restoration staff recharger recipe (Stage 3)
+scroll170	-1	-1	100	In front of you is a scroll with a description of the recipe for a staff recharger. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
+scroll171	-1	-1	1	Restoration Staff Recharger Recipe (Stage 4)
+scroll171	-1	-1	2	restoration staff recharger recipes (Stage 4)
+scroll171	-1	-1	3	restoration staff recharger recipe (Stage 4)
+scroll171	-1	-1	100	In front of you is a scroll with a description of the recipe for a staff recharger. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
+scroll172	-1	-1	1	Restoration Staff Recharger Recipe (Stage 5)
+scroll172	-1	-1	2	restoration staff recharger recipes (Stage 5)
+scroll172	-1	-1	3	restoration staff recharger recipe (Stage 5)
+scroll172	-1	-1	100	In front of you is a scroll with a description of the recipe for a staff recharger. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
+scroll173	-1	-1	1	Restoration Staff Recharger Recipe (Stage 6)
+scroll173	-1	-1	2	restoration staff recharger recipes (Stage 6)
+scroll173	-1	-1	3	restoration staff recharger recipe (Stage 6)
+scroll173	-1	-1	100	In front of you is a scroll with a description of the recipe for a staff recharger. Each recipe hides the painstaking and long-term work of several generations of magicians. In order not to lose such a valuable scroll, save it in a special recipe book.
 scroll174	-1	-1	1	Group Regeneration Powder Recipe (1 stage)
 scroll174	-1	-1	2	Group regeneration powder recipes (1 stage)
 scroll174	-1	-1	3	group regeneration powder recipe (1 stage)
@@ -7598,6 +7595,30 @@ specit_flag	6862	6867	3	The standard of the elements
 st_brushwood	-1	-1	1	brushwood
 st_brushwood	-1	-1	2	brushwood
 st_brushwood	-1	-1	3	brushwood
+st_charge	6189	6189	1	Restoration Staff Recharger I
+st_charge	6189	6189	2	restoration staff rechargers I
+st_charge	6189	6189	3	restoration staff recharger I
+st_charge	6189	6189	10	Charges it restores to a staff of restoration: %d. It only fits a staff of rank %d. Drag it onto the staff.
+st_charge	6190	6190	1	Restoration Staff Recharger II
+st_charge	6190	6190	2	restoration staff rechargers II
+st_charge	6190	6190	3	restoration staff recharger II
+st_charge	6190	6190	10	Charges it restores to a staff of restoration: %d. It only fits a staff of rank %d. Drag it onto the staff.
+st_charge	6191	6191	1	Restoration Staff Recharger III
+st_charge	6191	6191	2	restoration staff rechargers III
+st_charge	6191	6191	3	restoration staff recharger III
+st_charge	6191	6191	10	Charges it restores to a staff of restoration: %d. It only fits a staff of rank %d. Drag it onto the staff.
+st_charge	6192	6192	1	Restoration Staff Recharger IV
+st_charge	6192	6192	2	restoration staff rechargers IV
+st_charge	6192	6192	3	restoration staff recharger IV
+st_charge	6192	6192	10	Charges it restores to a staff of restoration: %d. It only fits a staff of rank %d. Drag it onto the staff.
+st_charge	6193	6193	1	Restoration Staff Recharger V
+st_charge	6193	6193	2	restoration staff rechargers V
+st_charge	6193	6193	3	restoration staff recharger V
+st_charge	6193	6193	10	Charges it restores to a staff of restoration: %d. It only fits a staff of rank %d. Drag it onto the staff.
+st_charge	6194	6194	1	Restoration Staff Recharger VI
+st_charge	6194	6194	2	restoration staff rechargers VI
+st_charge	6194	6194	3	restoration staff recharger VI
+st_charge	6194	6194	10	Charges it restores to a staff of restoration: %d. It only fits a staff of rank %d. Drag it onto the staff.
 st_chern	-1	-1	1	Inkwell
 st_chern	-1	-1	3	the inkwell
 st_chern	-1	-1	5	full
