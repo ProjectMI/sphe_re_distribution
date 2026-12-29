@@ -1,5 +1,5 @@
 locale	rule	match	word
-ru	0	word	fuck
+ru	0	substring	fuck
 ru	1	word	fucking
 ru	2	word	fucked
 ru	3	word	shit
@@ -131,7 +131,7 @@ ru	128	word	ипать
 ru	129	word	накуй
 ru	130	word	накуйа
 ru	131	prefix_before_vowel_or_end	гомосек
-western	0	word	fuck
+western	0	substring	fuck
 western	1	word	fucking
 western	2	word	fucked
 western	3	word	shit
